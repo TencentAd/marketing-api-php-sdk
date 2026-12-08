@@ -59,7 +59,8 @@ class WechatShopAuthorizationAddRequest implements ModelInterface, ArrayAccess
     protected static $swaggerTypes = [
         'accountId' => 'int',
         'wechatChannelsShopName' => 'string',
-        'authorizationTtl' => 'int'
+        'authorizationTtl' => 'int',
+        'autoAuthSameCorpChannels' => 'bool'
     ];
 
     /**
@@ -70,7 +71,8 @@ class WechatShopAuthorizationAddRequest implements ModelInterface, ArrayAccess
     protected static $swaggerFormats = [
         'accountId' => 'int64',
         'wechatChannelsShopName' => null,
-        'authorizationTtl' => 'int64'
+        'authorizationTtl' => 'int64',
+        'autoAuthSameCorpChannels' => null
     ];
 
     /**
@@ -102,7 +104,8 @@ class WechatShopAuthorizationAddRequest implements ModelInterface, ArrayAccess
     protected static $attributeMap = [
         'accountId' => 'account_id',
         'wechatChannelsShopName' => 'wechat_channels_shop_name',
-        'authorizationTtl' => 'authorization_ttl'
+        'authorizationTtl' => 'authorization_ttl',
+        'autoAuthSameCorpChannels' => 'auto_auth_same_corp_channels'
     ];
 
     /**
@@ -113,7 +116,8 @@ class WechatShopAuthorizationAddRequest implements ModelInterface, ArrayAccess
     protected static $setters = [
         'accountId' => 'setAccountId',
         'wechatChannelsShopName' => 'setWechatChannelsShopName',
-        'authorizationTtl' => 'setAuthorizationTtl'
+        'authorizationTtl' => 'setAuthorizationTtl',
+        'autoAuthSameCorpChannels' => 'setAutoAuthSameCorpChannels'
     ];
 
     /**
@@ -124,7 +128,8 @@ class WechatShopAuthorizationAddRequest implements ModelInterface, ArrayAccess
     protected static $getters = [
         'accountId' => 'getAccountId',
         'wechatChannelsShopName' => 'getWechatChannelsShopName',
-        'authorizationTtl' => 'getAuthorizationTtl'
+        'authorizationTtl' => 'getAuthorizationTtl',
+        'autoAuthSameCorpChannels' => 'getAutoAuthSameCorpChannels'
     ];
 
     /**
@@ -190,6 +195,7 @@ class WechatShopAuthorizationAddRequest implements ModelInterface, ArrayAccess
         $this->container['accountId'] = isset($data['accountId']) ? $data['accountId'] : null;
         $this->container['wechatChannelsShopName'] = isset($data['wechatChannelsShopName']) ? $data['wechatChannelsShopName'] : null;
         $this->container['authorizationTtl'] = isset($data['authorizationTtl']) ? $data['authorizationTtl'] : null;
+        $this->container['autoAuthSameCorpChannels'] = isset($data['autoAuthSameCorpChannels']) ? $data['autoAuthSameCorpChannels'] : null;
     }
 
     /**
@@ -284,6 +290,30 @@ class WechatShopAuthorizationAddRequest implements ModelInterface, ArrayAccess
     public function setAuthorizationTtl($authorizationTtl)
     {
         $this->container['authorizationTtl'] = $authorizationTtl;
+
+        return $this;
+    }
+
+    /**
+     * Gets autoAuthSameCorpChannels
+     *
+     * @return bool|mixed
+     */
+    public function getAutoAuthSameCorpChannels()
+    {
+        return $this->container['autoAuthSameCorpChannels'];
+    }
+
+    /**
+     * Sets autoAuthSameCorpChannels
+     *
+     * @param bool|mixed $autoAuthSameCorpChannels autoAuthSameCorpChannels
+     *
+     * @return $this
+     */
+    public function setAutoAuthSameCorpChannels($autoAuthSameCorpChannels)
+    {
+        $this->container['autoAuthSameCorpChannels'] = $autoAuthSameCorpChannels;
 
         return $this;
     }

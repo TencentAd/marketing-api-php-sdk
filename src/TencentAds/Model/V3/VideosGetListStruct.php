@@ -92,6 +92,7 @@ class VideosGetListStruct implements ModelInterface, ArrayAccess
         'status' => '\TencentAds\Model\V3\MediaStatusType',
         'similarityStatus' => '\TencentAds\Model\V3\SimilarityStatus',
         'aigcFlag' => '\TencentAds\Model\V3\AigcFlag',
+        'aiDeclaration' => '\TencentAds\Model\V3\AiDeclaration',
         'coverId' => 'string'
     ];
 
@@ -135,6 +136,7 @@ class VideosGetListStruct implements ModelInterface, ArrayAccess
         'status' => null,
         'similarityStatus' => null,
         'aigcFlag' => null,
+        'aiDeclaration' => null,
         'coverId' => null
     ];
 
@@ -199,6 +201,7 @@ class VideosGetListStruct implements ModelInterface, ArrayAccess
         'status' => 'status',
         'similarityStatus' => 'similarity_status',
         'aigcFlag' => 'aigc_flag',
+        'aiDeclaration' => 'ai_declaration',
         'coverId' => 'cover_id'
     ];
 
@@ -242,6 +245,7 @@ class VideosGetListStruct implements ModelInterface, ArrayAccess
         'status' => 'setStatus',
         'similarityStatus' => 'setSimilarityStatus',
         'aigcFlag' => 'setAigcFlag',
+        'aiDeclaration' => 'setAiDeclaration',
         'coverId' => 'setCoverId'
     ];
 
@@ -285,6 +289,7 @@ class VideosGetListStruct implements ModelInterface, ArrayAccess
         'status' => 'getStatus',
         'similarityStatus' => 'getSimilarityStatus',
         'aigcFlag' => 'getAigcFlag',
+        'aiDeclaration' => 'getAiDeclaration',
         'coverId' => 'getCoverId'
     ];
 
@@ -382,6 +387,7 @@ class VideosGetListStruct implements ModelInterface, ArrayAccess
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['similarityStatus'] = isset($data['similarityStatus']) ? $data['similarityStatus'] : null;
         $this->container['aigcFlag'] = isset($data['aigcFlag']) ? $data['aigcFlag'] : null;
+        $this->container['aiDeclaration'] = isset($data['aiDeclaration']) ? $data['aiDeclaration'] : null;
         $this->container['coverId'] = isset($data['coverId']) ? $data['coverId'] : null;
     }
 
@@ -1221,6 +1227,30 @@ class VideosGetListStruct implements ModelInterface, ArrayAccess
     public function setAigcFlag($aigcFlag)
     {
         $this->container['aigcFlag'] = $aigcFlag;
+
+        return $this;
+    }
+
+    /**
+     * Gets aiDeclaration
+     *
+     * @return \TencentAds\Model\V3\AiDeclaration|mixed
+     */
+    public function getAiDeclaration()
+    {
+        return $this->container['aiDeclaration'];
+    }
+
+    /**
+     * Sets aiDeclaration
+     *
+     * @param \TencentAds\Model\V3\AiDeclaration|mixed $aiDeclaration aiDeclaration
+     *
+     * @return $this
+     */
+    public function setAiDeclaration($aiDeclaration)
+    {
+        $this->container['aiDeclaration'] = $aiDeclaration;
 
         return $this;
     }

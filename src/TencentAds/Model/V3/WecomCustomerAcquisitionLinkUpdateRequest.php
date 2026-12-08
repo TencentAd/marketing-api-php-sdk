@@ -63,7 +63,10 @@ class WecomCustomerAcquisitionLinkUpdateRequest implements ModelInterface, Array
         'linkName' => 'string',
         'userIdList' => 'string[]',
         'departmentIdList' => 'int[]',
-        'skipVerify' => 'bool'
+        'skipVerify' => 'bool',
+        'state' => 'string',
+        'tagList' => 'string',
+        'welcomeMsg' => 'string'
     ];
 
     /**
@@ -78,7 +81,10 @@ class WecomCustomerAcquisitionLinkUpdateRequest implements ModelInterface, Array
         'linkName' => null,
         'userIdList' => null,
         'departmentIdList' => 'int64',
-        'skipVerify' => null
+        'skipVerify' => null,
+        'state' => null,
+        'tagList' => null,
+        'welcomeMsg' => null
     ];
 
     /**
@@ -114,7 +120,10 @@ class WecomCustomerAcquisitionLinkUpdateRequest implements ModelInterface, Array
         'linkName' => 'link_name',
         'userIdList' => 'user_id_list',
         'departmentIdList' => 'department_id_list',
-        'skipVerify' => 'skip_verify'
+        'skipVerify' => 'skip_verify',
+        'state' => 'state',
+        'tagList' => 'tag_list',
+        'welcomeMsg' => 'welcome_msg'
     ];
 
     /**
@@ -129,7 +138,10 @@ class WecomCustomerAcquisitionLinkUpdateRequest implements ModelInterface, Array
         'linkName' => 'setLinkName',
         'userIdList' => 'setUserIdList',
         'departmentIdList' => 'setDepartmentIdList',
-        'skipVerify' => 'setSkipVerify'
+        'skipVerify' => 'setSkipVerify',
+        'state' => 'setState',
+        'tagList' => 'setTagList',
+        'welcomeMsg' => 'setWelcomeMsg'
     ];
 
     /**
@@ -144,7 +156,10 @@ class WecomCustomerAcquisitionLinkUpdateRequest implements ModelInterface, Array
         'linkName' => 'getLinkName',
         'userIdList' => 'getUserIdList',
         'departmentIdList' => 'getDepartmentIdList',
-        'skipVerify' => 'getSkipVerify'
+        'skipVerify' => 'getSkipVerify',
+        'state' => 'getState',
+        'tagList' => 'getTagList',
+        'welcomeMsg' => 'getWelcomeMsg'
     ];
 
     /**
@@ -214,6 +229,9 @@ class WecomCustomerAcquisitionLinkUpdateRequest implements ModelInterface, Array
         $this->container['userIdList'] = isset($data['userIdList']) ? $data['userIdList'] : null;
         $this->container['departmentIdList'] = isset($data['departmentIdList']) ? $data['departmentIdList'] : null;
         $this->container['skipVerify'] = isset($data['skipVerify']) ? $data['skipVerify'] : null;
+        $this->container['state'] = isset($data['state']) ? $data['state'] : null;
+        $this->container['tagList'] = isset($data['tagList']) ? $data['tagList'] : null;
+        $this->container['welcomeMsg'] = isset($data['welcomeMsg']) ? $data['welcomeMsg'] : null;
     }
 
     /**
@@ -404,6 +422,78 @@ class WecomCustomerAcquisitionLinkUpdateRequest implements ModelInterface, Array
     public function setSkipVerify($skipVerify)
     {
         $this->container['skipVerify'] = $skipVerify;
+
+        return $this;
+    }
+
+    /**
+     * Gets state
+     *
+     * @return string|mixed
+     */
+    public function getState()
+    {
+        return $this->container['state'];
+    }
+
+    /**
+     * Sets state
+     *
+     * @param string|mixed $state state
+     *
+     * @return $this
+     */
+    public function setState($state)
+    {
+        $this->container['state'] = $state;
+
+        return $this;
+    }
+
+    /**
+     * Gets tagList
+     *
+     * @return string|mixed
+     */
+    public function getTagList()
+    {
+        return $this->container['tagList'];
+    }
+
+    /**
+     * Sets tagList
+     *
+     * @param string|mixed $tagList tagList
+     *
+     * @return $this
+     */
+    public function setTagList($tagList)
+    {
+        $this->container['tagList'] = $tagList;
+
+        return $this;
+    }
+
+    /**
+     * Gets welcomeMsg
+     *
+     * @return string|mixed
+     */
+    public function getWelcomeMsg()
+    {
+        return $this->container['welcomeMsg'];
+    }
+
+    /**
+     * Sets welcomeMsg
+     *
+     * @param string|mixed $welcomeMsg welcomeMsg
+     *
+     * @return $this
+     */
+    public function setWelcomeMsg($welcomeMsg)
+    {
+        $this->container['welcomeMsg'] = $welcomeMsg;
 
         return $this;
     }

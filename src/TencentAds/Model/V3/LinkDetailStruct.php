@@ -64,7 +64,10 @@ class LinkDetailStruct implements ModelInterface, ArrayAccess
         'createTime' => 'int',
         'skipVerify' => 'bool',
         'userIdList' => 'string[]',
-        'departmentIdList' => 'int[]'
+        'departmentIdList' => 'int[]',
+        'state' => 'string',
+        'tagList' => 'string',
+        'welcomeMsg' => 'string'
     ];
 
     /**
@@ -79,7 +82,10 @@ class LinkDetailStruct implements ModelInterface, ArrayAccess
         'createTime' => 'int64',
         'skipVerify' => null,
         'userIdList' => null,
-        'departmentIdList' => 'int64'
+        'departmentIdList' => 'int64',
+        'state' => null,
+        'tagList' => null,
+        'welcomeMsg' => null
     ];
 
     /**
@@ -115,7 +121,10 @@ class LinkDetailStruct implements ModelInterface, ArrayAccess
         'createTime' => 'create_time',
         'skipVerify' => 'skip_verify',
         'userIdList' => 'user_id_list',
-        'departmentIdList' => 'department_id_list'
+        'departmentIdList' => 'department_id_list',
+        'state' => 'state',
+        'tagList' => 'tag_list',
+        'welcomeMsg' => 'welcome_msg'
     ];
 
     /**
@@ -130,7 +139,10 @@ class LinkDetailStruct implements ModelInterface, ArrayAccess
         'createTime' => 'setCreateTime',
         'skipVerify' => 'setSkipVerify',
         'userIdList' => 'setUserIdList',
-        'departmentIdList' => 'setDepartmentIdList'
+        'departmentIdList' => 'setDepartmentIdList',
+        'state' => 'setState',
+        'tagList' => 'setTagList',
+        'welcomeMsg' => 'setWelcomeMsg'
     ];
 
     /**
@@ -145,7 +157,10 @@ class LinkDetailStruct implements ModelInterface, ArrayAccess
         'createTime' => 'getCreateTime',
         'skipVerify' => 'getSkipVerify',
         'userIdList' => 'getUserIdList',
-        'departmentIdList' => 'getDepartmentIdList'
+        'departmentIdList' => 'getDepartmentIdList',
+        'state' => 'getState',
+        'tagList' => 'getTagList',
+        'welcomeMsg' => 'getWelcomeMsg'
     ];
 
     /**
@@ -215,6 +230,9 @@ class LinkDetailStruct implements ModelInterface, ArrayAccess
         $this->container['skipVerify'] = isset($data['skipVerify']) ? $data['skipVerify'] : null;
         $this->container['userIdList'] = isset($data['userIdList']) ? $data['userIdList'] : null;
         $this->container['departmentIdList'] = isset($data['departmentIdList']) ? $data['departmentIdList'] : null;
+        $this->container['state'] = isset($data['state']) ? $data['state'] : null;
+        $this->container['tagList'] = isset($data['tagList']) ? $data['tagList'] : null;
+        $this->container['welcomeMsg'] = isset($data['welcomeMsg']) ? $data['welcomeMsg'] : null;
     }
 
     /**
@@ -405,6 +423,78 @@ class LinkDetailStruct implements ModelInterface, ArrayAccess
     public function setDepartmentIdList($departmentIdList)
     {
         $this->container['departmentIdList'] = $departmentIdList;
+
+        return $this;
+    }
+
+    /**
+     * Gets state
+     *
+     * @return string|mixed
+     */
+    public function getState()
+    {
+        return $this->container['state'];
+    }
+
+    /**
+     * Sets state
+     *
+     * @param string|mixed $state state
+     *
+     * @return $this
+     */
+    public function setState($state)
+    {
+        $this->container['state'] = $state;
+
+        return $this;
+    }
+
+    /**
+     * Gets tagList
+     *
+     * @return string|mixed
+     */
+    public function getTagList()
+    {
+        return $this->container['tagList'];
+    }
+
+    /**
+     * Sets tagList
+     *
+     * @param string|mixed $tagList tagList
+     *
+     * @return $this
+     */
+    public function setTagList($tagList)
+    {
+        $this->container['tagList'] = $tagList;
+
+        return $this;
+    }
+
+    /**
+     * Gets welcomeMsg
+     *
+     * @return string|mixed
+     */
+    public function getWelcomeMsg()
+    {
+        return $this->container['welcomeMsg'];
+    }
+
+    /**
+     * Sets welcomeMsg
+     *
+     * @param string|mixed $welcomeMsg welcomeMsg
+     *
+     * @return $this
+     */
+    public function setWelcomeMsg($welcomeMsg)
+    {
+        $this->container['welcomeMsg'] = $welcomeMsg;
 
         return $this;
     }

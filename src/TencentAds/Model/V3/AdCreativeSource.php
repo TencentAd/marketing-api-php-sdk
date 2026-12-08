@@ -61,6 +61,7 @@ class AdCreativeSource
     const QYT_SMART_AIGC = 'AD_CREATIVE_QYT_SMART_AIGC';
     const SMART_DELIVERY_AIGC_ENHANCE = 'AD_CREATIVE_SMART_DELIVERY_AIGC_ENHANCE';
     const MANAGEMENT_AIGC = 'AD_CREATIVE_MANAGEMENT_AIGC';
+    const CHANNELS_QUICK_PROMOTION_HOSTING = 'AD_CREATIVE_CHANNELS_QUICK_PROMOTION_HOSTING';
     
     /**
      * Gets allowable values of the enum
@@ -86,6 +87,7 @@ class AdCreativeSource
             self::QYT_SMART_AIGC,
             self::SMART_DELIVERY_AIGC_ENHANCE,
             self::MANAGEMENT_AIGC,
+            self::CHANNELS_QUICK_PROMOTION_HOSTING,
         ];
     }
 }

@@ -61,7 +61,8 @@ class WxgWechatChannelsComponent implements ModelInterface, ArrayAccess
         'componentType' => '\TencentAds\Model\V3\WechatChannelsComponentType',
         'icon' => 'string',
         'wording' => 'string',
-        'componentUuid' => 'string'
+        'componentUuid' => 'string',
+        'componentSubType' => '\TencentAds\Model\V3\WechatChannelsComponentSubType'
     ];
 
     /**
@@ -73,7 +74,8 @@ class WxgWechatChannelsComponent implements ModelInterface, ArrayAccess
         'componentType' => null,
         'icon' => null,
         'wording' => null,
-        'componentUuid' => null
+        'componentUuid' => null,
+        'componentSubType' => null
     ];
 
     /**
@@ -106,7 +108,8 @@ class WxgWechatChannelsComponent implements ModelInterface, ArrayAccess
         'componentType' => 'component_type',
         'icon' => 'icon',
         'wording' => 'wording',
-        'componentUuid' => 'component_uuid'
+        'componentUuid' => 'component_uuid',
+        'componentSubType' => 'component_sub_type'
     ];
 
     /**
@@ -118,7 +121,8 @@ class WxgWechatChannelsComponent implements ModelInterface, ArrayAccess
         'componentType' => 'setComponentType',
         'icon' => 'setIcon',
         'wording' => 'setWording',
-        'componentUuid' => 'setComponentUuid'
+        'componentUuid' => 'setComponentUuid',
+        'componentSubType' => 'setComponentSubType'
     ];
 
     /**
@@ -130,7 +134,8 @@ class WxgWechatChannelsComponent implements ModelInterface, ArrayAccess
         'componentType' => 'getComponentType',
         'icon' => 'getIcon',
         'wording' => 'getWording',
-        'componentUuid' => 'getComponentUuid'
+        'componentUuid' => 'getComponentUuid',
+        'componentSubType' => 'getComponentSubType'
     ];
 
     /**
@@ -197,6 +202,7 @@ class WxgWechatChannelsComponent implements ModelInterface, ArrayAccess
         $this->container['icon'] = isset($data['icon']) ? $data['icon'] : null;
         $this->container['wording'] = isset($data['wording']) ? $data['wording'] : null;
         $this->container['componentUuid'] = isset($data['componentUuid']) ? $data['componentUuid'] : null;
+        $this->container['componentSubType'] = isset($data['componentSubType']) ? $data['componentSubType'] : null;
     }
 
     /**
@@ -315,6 +321,30 @@ class WxgWechatChannelsComponent implements ModelInterface, ArrayAccess
     public function setComponentUuid($componentUuid)
     {
         $this->container['componentUuid'] = $componentUuid;
+
+        return $this;
+    }
+
+    /**
+     * Gets componentSubType
+     *
+     * @return \TencentAds\Model\V3\WechatChannelsComponentSubType|mixed
+     */
+    public function getComponentSubType()
+    {
+        return $this->container['componentSubType'];
+    }
+
+    /**
+     * Sets componentSubType
+     *
+     * @param \TencentAds\Model\V3\WechatChannelsComponentSubType|mixed $componentSubType componentSubType
+     *
+     * @return $this
+     */
+    public function setComponentSubType($componentSubType)
+    {
+        $this->container['componentSubType'] = $componentSubType;
 
         return $this;
     }

@@ -47,6 +47,7 @@ class CreatedSourceType
     const UNKNOWN = 'CREATE_SOURCE_TYPE_UNKNOWN';
     const REWARD_QUEST = 'CREATE_SOURCE_TYPE_REWARD_QUEST';
     const FREETRADE = 'CREATE_SOURCE_TYPE_FREETRADE';
+    const CHANNELS_QUICK_PROMOTION = 'CREATE_SOURCE_TYPE_CHANNELS_QUICK_PROMOTION';
     
     /**
      * Gets allowable values of the enum
@@ -58,6 +59,7 @@ class CreatedSourceType
             self::UNKNOWN,
             self::REWARD_QUEST,
             self::FREETRADE,
+            self::CHANNELS_QUICK_PROMOTION,
         ];
     }
 }

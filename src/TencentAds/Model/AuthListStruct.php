@@ -68,7 +68,8 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         'auditMsg' => 'string',
         'authType' => '\TencentAds\Model\WechatAuthType',
         'authScope' => '\TencentAds\Model\WechatAuthScope',
-        'isAdAcct' => 'bool'
+        'isAdAcct' => 'bool',
+        'authSubScope' => '\TencentAds\Model\WechatAuthSubScope'
     ];
 
     /**
@@ -87,7 +88,8 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         'auditMsg' => null,
         'authType' => null,
         'authScope' => null,
-        'isAdAcct' => null
+        'isAdAcct' => null,
+        'authSubScope' => null
     ];
 
     /**
@@ -127,7 +129,8 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         'auditMsg' => 'audit_msg',
         'authType' => 'auth_type',
         'authScope' => 'auth_scope',
-        'isAdAcct' => 'is_ad_acct'
+        'isAdAcct' => 'is_ad_acct',
+        'authSubScope' => 'auth_sub_scope'
     ];
 
     /**
@@ -146,7 +149,8 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         'auditMsg' => 'setAuditMsg',
         'authType' => 'setAuthType',
         'authScope' => 'setAuthScope',
-        'isAdAcct' => 'setIsAdAcct'
+        'isAdAcct' => 'setIsAdAcct',
+        'authSubScope' => 'setAuthSubScope'
     ];
 
     /**
@@ -165,7 +169,8 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         'auditMsg' => 'getAuditMsg',
         'authType' => 'getAuthType',
         'authScope' => 'getAuthScope',
-        'isAdAcct' => 'getIsAdAcct'
+        'isAdAcct' => 'getIsAdAcct',
+        'authSubScope' => 'getAuthSubScope'
     ];
 
     /**
@@ -239,6 +244,7 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         $this->container['authType'] = isset($data['authType']) ? $data['authType'] : null;
         $this->container['authScope'] = isset($data['authScope']) ? $data['authScope'] : null;
         $this->container['isAdAcct'] = isset($data['isAdAcct']) ? $data['isAdAcct'] : null;
+        $this->container['authSubScope'] = isset($data['authSubScope']) ? $data['authSubScope'] : null;
     }
 
     /**
@@ -525,6 +531,30 @@ class AuthListStruct implements ModelInterface, ArrayAccess
     public function setIsAdAcct($isAdAcct)
     {
         $this->container['isAdAcct'] = $isAdAcct;
+
+        return $this;
+    }
+
+    /**
+     * Gets authSubScope
+     *
+     * @return \TencentAds\Model\WechatAuthSubScope|mixed
+     */
+    public function getAuthSubScope()
+    {
+        return $this->container['authSubScope'];
+    }
+
+    /**
+     * Sets authSubScope
+     *
+     * @param \TencentAds\Model\WechatAuthSubScope|mixed $authSubScope authSubScope
+     *
+     * @return $this
+     */
+    public function setAuthSubScope($authSubScope)
+    {
+        $this->container['authSubScope'] = $authSubScope;
 
         return $this;
     }

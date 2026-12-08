@@ -49,6 +49,7 @@ class PlotType
     const HEART_BEAT = 'HEART_BEAT';
     const MULTI_PACKET = 'MULTI_PACKET';
     const GIFT_STORY = 'GIFT_STORY';
+    const CNY_GREETING_AD = 'CNY_GREETING_AD';
     
     /**
      * Gets allowable values of the enum
@@ -62,6 +63,7 @@ class PlotType
             self::HEART_BEAT,
             self::MULTI_PACKET,
             self::GIFT_STORY,
+            self::CNY_GREETING_AD,
         ];
     }
 }

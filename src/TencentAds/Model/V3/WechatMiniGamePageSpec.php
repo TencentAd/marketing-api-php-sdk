@@ -59,7 +59,8 @@ class WechatMiniGamePageSpec implements ModelInterface, ArrayAccess
       */
     protected static $swaggerTypes = [
         'miniGameTrackingParameter' => 'string',
-        'miniGameId' => 'string'
+        'miniGameId' => 'string',
+        'playBoxInfo' => '\TencentAds\Model\V3\PlayBoxInfoStruct[]'
     ];
 
     /**
@@ -69,7 +70,8 @@ class WechatMiniGamePageSpec implements ModelInterface, ArrayAccess
       */
     protected static $swaggerFormats = [
         'miniGameTrackingParameter' => null,
-        'miniGameId' => null
+        'miniGameId' => null,
+        'playBoxInfo' => null
     ];
 
     /**
@@ -100,7 +102,8 @@ class WechatMiniGamePageSpec implements ModelInterface, ArrayAccess
      */
     protected static $attributeMap = [
         'miniGameTrackingParameter' => 'mini_game_tracking_parameter',
-        'miniGameId' => 'mini_game_id'
+        'miniGameId' => 'mini_game_id',
+        'playBoxInfo' => 'play_box_info'
     ];
 
     /**
@@ -110,7 +113,8 @@ class WechatMiniGamePageSpec implements ModelInterface, ArrayAccess
      */
     protected static $setters = [
         'miniGameTrackingParameter' => 'setMiniGameTrackingParameter',
-        'miniGameId' => 'setMiniGameId'
+        'miniGameId' => 'setMiniGameId',
+        'playBoxInfo' => 'setPlayBoxInfo'
     ];
 
     /**
@@ -120,7 +124,8 @@ class WechatMiniGamePageSpec implements ModelInterface, ArrayAccess
      */
     protected static $getters = [
         'miniGameTrackingParameter' => 'getMiniGameTrackingParameter',
-        'miniGameId' => 'getMiniGameId'
+        'miniGameId' => 'getMiniGameId',
+        'playBoxInfo' => 'getPlayBoxInfo'
     ];
 
     /**
@@ -185,6 +190,7 @@ class WechatMiniGamePageSpec implements ModelInterface, ArrayAccess
     {
         $this->container['miniGameTrackingParameter'] = isset($data['miniGameTrackingParameter']) ? $data['miniGameTrackingParameter'] : null;
         $this->container['miniGameId'] = isset($data['miniGameId']) ? $data['miniGameId'] : null;
+        $this->container['playBoxInfo'] = isset($data['playBoxInfo']) ? $data['playBoxInfo'] : null;
     }
 
     /**
@@ -255,6 +261,30 @@ class WechatMiniGamePageSpec implements ModelInterface, ArrayAccess
     public function setMiniGameId($miniGameId)
     {
         $this->container['miniGameId'] = $miniGameId;
+
+        return $this;
+    }
+
+    /**
+     * Gets playBoxInfo
+     *
+     * @return \TencentAds\Model\V3\PlayBoxInfoStruct[]|mixed
+     */
+    public function getPlayBoxInfo()
+    {
+        return $this->container['playBoxInfo'];
+    }
+
+    /**
+     * Sets playBoxInfo
+     *
+     * @param \TencentAds\Model\V3\PlayBoxInfoStruct[]|mixed $playBoxInfo playBoxInfo
+     *
+     * @return $this
+     */
+    public function setPlayBoxInfo($playBoxInfo)
+    {
+        $this->container['playBoxInfo'] = $playBoxInfo;
 
         return $this;
     }

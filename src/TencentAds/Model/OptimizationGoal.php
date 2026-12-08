@@ -165,6 +165,7 @@ class OptimizationGoal
     const COUPON_AMOUNT = 'OPTIMIZATIONGOAL_COUPON_AMOUNT';
     const EFFECTIVE_CONSULT = 'OPTIMIZATIONGOAL_EFFECTIVE_CONSULT';
     const EFFECTIVE_ADD_GROUP = 'OPTIMIZATIONGOAL_EFFECTIVE_ADD_GROUP';
+    const ENTER_LIVE_ROOM = 'OPTIMIZATIONGOAL_ENTER_LIVE_ROOM';
     
     /**
      * Gets allowable values of the enum
@@ -294,6 +295,7 @@ class OptimizationGoal
             self::COUPON_AMOUNT,
             self::EFFECTIVE_CONSULT,
             self::EFFECTIVE_ADD_GROUP,
+            self::ENTER_LIVE_ROOM,
         ];
     }
 }

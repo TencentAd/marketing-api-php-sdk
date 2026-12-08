@@ -105,7 +105,8 @@ class SmartDeliveryGoalSpec implements ModelInterface, ArrayAccess
         'qytNetProfitRoiSpec' => '\TencentAds\Model\V3\SmartDeliveryGoalQytSpec',
         'wechatStoreNetProfitRoiSpec' => '\TencentAds\Model\V3\SmartDeliveryGoalWechatStoreNetProfitRoiSpec',
         'wechatStoreNetProfitSpec' => '\TencentAds\Model\V3\SmartDeliveryGoalWechatStoreNetProfitSpec',
-        'qytCollectSpec' => '\TencentAds\Model\V3\SmartDeliveryGoalQytSpec'
+        'qytCollectSpec' => '\TencentAds\Model\V3\SmartDeliveryGoalQytSpec',
+        'wechatStoreFirstTwentyFourHourOrderRoiSpec' => '\TencentAds\Model\V3\SmartDeliveryGoalWechatStoreFirstTwentyFourHourOrderRoiSpec'
     ];
 
     /**
@@ -161,7 +162,8 @@ class SmartDeliveryGoalSpec implements ModelInterface, ArrayAccess
         'qytNetProfitRoiSpec' => null,
         'wechatStoreNetProfitRoiSpec' => null,
         'wechatStoreNetProfitSpec' => null,
-        'qytCollectSpec' => null
+        'qytCollectSpec' => null,
+        'wechatStoreFirstTwentyFourHourOrderRoiSpec' => null
     ];
 
     /**
@@ -238,7 +240,8 @@ class SmartDeliveryGoalSpec implements ModelInterface, ArrayAccess
         'qytNetProfitRoiSpec' => 'qyt_net_profit_roi_spec',
         'wechatStoreNetProfitRoiSpec' => 'wechat_store_net_profit_roi_spec',
         'wechatStoreNetProfitSpec' => 'wechat_store_net_profit_spec',
-        'qytCollectSpec' => 'qyt_collect_spec'
+        'qytCollectSpec' => 'qyt_collect_spec',
+        'wechatStoreFirstTwentyFourHourOrderRoiSpec' => 'wechat_store_first_twenty_four_hour_order_roi_spec'
     ];
 
     /**
@@ -294,7 +297,8 @@ class SmartDeliveryGoalSpec implements ModelInterface, ArrayAccess
         'qytNetProfitRoiSpec' => 'setQytNetProfitRoiSpec',
         'wechatStoreNetProfitRoiSpec' => 'setWechatStoreNetProfitRoiSpec',
         'wechatStoreNetProfitSpec' => 'setWechatStoreNetProfitSpec',
-        'qytCollectSpec' => 'setQytCollectSpec'
+        'qytCollectSpec' => 'setQytCollectSpec',
+        'wechatStoreFirstTwentyFourHourOrderRoiSpec' => 'setWechatStoreFirstTwentyFourHourOrderRoiSpec'
     ];
 
     /**
@@ -350,7 +354,8 @@ class SmartDeliveryGoalSpec implements ModelInterface, ArrayAccess
         'qytNetProfitRoiSpec' => 'getQytNetProfitRoiSpec',
         'wechatStoreNetProfitRoiSpec' => 'getWechatStoreNetProfitRoiSpec',
         'wechatStoreNetProfitSpec' => 'getWechatStoreNetProfitSpec',
-        'qytCollectSpec' => 'getQytCollectSpec'
+        'qytCollectSpec' => 'getQytCollectSpec',
+        'wechatStoreFirstTwentyFourHourOrderRoiSpec' => 'getWechatStoreFirstTwentyFourHourOrderRoiSpec'
     ];
 
     /**
@@ -461,6 +466,7 @@ class SmartDeliveryGoalSpec implements ModelInterface, ArrayAccess
         $this->container['wechatStoreNetProfitRoiSpec'] = isset($data['wechatStoreNetProfitRoiSpec']) ? $data['wechatStoreNetProfitRoiSpec'] : null;
         $this->container['wechatStoreNetProfitSpec'] = isset($data['wechatStoreNetProfitSpec']) ? $data['wechatStoreNetProfitSpec'] : null;
         $this->container['qytCollectSpec'] = isset($data['qytCollectSpec']) ? $data['qytCollectSpec'] : null;
+        $this->container['wechatStoreFirstTwentyFourHourOrderRoiSpec'] = isset($data['wechatStoreFirstTwentyFourHourOrderRoiSpec']) ? $data['wechatStoreFirstTwentyFourHourOrderRoiSpec'] : null;
     }
 
     /**
@@ -1635,6 +1641,30 @@ class SmartDeliveryGoalSpec implements ModelInterface, ArrayAccess
     public function setQytCollectSpec($qytCollectSpec)
     {
         $this->container['qytCollectSpec'] = $qytCollectSpec;
+
+        return $this;
+    }
+
+    /**
+     * Gets wechatStoreFirstTwentyFourHourOrderRoiSpec
+     *
+     * @return \TencentAds\Model\V3\SmartDeliveryGoalWechatStoreFirstTwentyFourHourOrderRoiSpec|mixed
+     */
+    public function getWechatStoreFirstTwentyFourHourOrderRoiSpec()
+    {
+        return $this->container['wechatStoreFirstTwentyFourHourOrderRoiSpec'];
+    }
+
+    /**
+     * Sets wechatStoreFirstTwentyFourHourOrderRoiSpec
+     *
+     * @param \TencentAds\Model\V3\SmartDeliveryGoalWechatStoreFirstTwentyFourHourOrderRoiSpec|mixed $wechatStoreFirstTwentyFourHourOrderRoiSpec wechatStoreFirstTwentyFourHourOrderRoiSpec
+     *
+     * @return $this
+     */
+    public function setWechatStoreFirstTwentyFourHourOrderRoiSpec($wechatStoreFirstTwentyFourHourOrderRoiSpec)
+    {
+        $this->container['wechatStoreFirstTwentyFourHourOrderRoiSpec'] = $wechatStoreFirstTwentyFourHourOrderRoiSpec;
 
         return $this;
     }

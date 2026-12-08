@@ -59,7 +59,8 @@ class OnlinePreviewQrcodeGetResponseData implements ModelInterface, ArrayAccess
     protected static $swaggerTypes = [
         'qrcodeUrl' => 'string',
         'expirationTime' => 'int',
-        'userIdType' => '\TencentAds\Model\V3\ViewerIdType'
+        'userIdType' => '\TencentAds\Model\V3\ViewerIdType',
+        'tips' => 'string'
     ];
 
     /**
@@ -70,7 +71,8 @@ class OnlinePreviewQrcodeGetResponseData implements ModelInterface, ArrayAccess
     protected static $swaggerFormats = [
         'qrcodeUrl' => null,
         'expirationTime' => 'int64',
-        'userIdType' => null
+        'userIdType' => null,
+        'tips' => null
     ];
 
     /**
@@ -102,7 +104,8 @@ class OnlinePreviewQrcodeGetResponseData implements ModelInterface, ArrayAccess
     protected static $attributeMap = [
         'qrcodeUrl' => 'qrcode_url',
         'expirationTime' => 'expiration_time',
-        'userIdType' => 'user_id_type'
+        'userIdType' => 'user_id_type',
+        'tips' => 'tips'
     ];
 
     /**
@@ -113,7 +116,8 @@ class OnlinePreviewQrcodeGetResponseData implements ModelInterface, ArrayAccess
     protected static $setters = [
         'qrcodeUrl' => 'setQrcodeUrl',
         'expirationTime' => 'setExpirationTime',
-        'userIdType' => 'setUserIdType'
+        'userIdType' => 'setUserIdType',
+        'tips' => 'setTips'
     ];
 
     /**
@@ -124,7 +128,8 @@ class OnlinePreviewQrcodeGetResponseData implements ModelInterface, ArrayAccess
     protected static $getters = [
         'qrcodeUrl' => 'getQrcodeUrl',
         'expirationTime' => 'getExpirationTime',
-        'userIdType' => 'getUserIdType'
+        'userIdType' => 'getUserIdType',
+        'tips' => 'getTips'
     ];
 
     /**
@@ -190,6 +195,7 @@ class OnlinePreviewQrcodeGetResponseData implements ModelInterface, ArrayAccess
         $this->container['qrcodeUrl'] = isset($data['qrcodeUrl']) ? $data['qrcodeUrl'] : null;
         $this->container['expirationTime'] = isset($data['expirationTime']) ? $data['expirationTime'] : null;
         $this->container['userIdType'] = isset($data['userIdType']) ? $data['userIdType'] : null;
+        $this->container['tips'] = isset($data['tips']) ? $data['tips'] : null;
     }
 
     /**
@@ -284,6 +290,30 @@ class OnlinePreviewQrcodeGetResponseData implements ModelInterface, ArrayAccess
     public function setUserIdType($userIdType)
     {
         $this->container['userIdType'] = $userIdType;
+
+        return $this;
+    }
+
+    /**
+     * Gets tips
+     *
+     * @return string|mixed
+     */
+    public function getTips()
+    {
+        return $this->container['tips'];
+    }
+
+    /**
+     * Sets tips
+     *
+     * @param string|mixed $tips tips
+     *
+     * @return $this
+     */
+    public function setTips($tips)
+    {
+        $this->container['tips'] = $tips;
 
         return $this;
     }

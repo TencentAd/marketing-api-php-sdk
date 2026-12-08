@@ -76,7 +76,8 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         'createdSourceList' => 'string[]',
         'authorizationQrCodeUrl' => 'string',
         'authorizationExpiredTime' => 'int',
-        'authorizationAgreement' => 'string'
+        'authorizationAgreement' => 'string',
+        'authorizationSubScope' => '\TencentAds\Model\V3\WechatChannelsAuthSubScope'
     ];
 
     /**
@@ -103,7 +104,8 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         'createdSourceList' => null,
         'authorizationQrCodeUrl' => null,
         'authorizationExpiredTime' => 'int64',
-        'authorizationAgreement' => null
+        'authorizationAgreement' => null,
+        'authorizationSubScope' => null
     ];
 
     /**
@@ -151,7 +153,8 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         'createdSourceList' => 'created_source_list',
         'authorizationQrCodeUrl' => 'authorization_qr_code_url',
         'authorizationExpiredTime' => 'authorization_expired_time',
-        'authorizationAgreement' => 'authorization_agreement'
+        'authorizationAgreement' => 'authorization_agreement',
+        'authorizationSubScope' => 'authorization_sub_scope'
     ];
 
     /**
@@ -178,7 +181,8 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         'createdSourceList' => 'setCreatedSourceList',
         'authorizationQrCodeUrl' => 'setAuthorizationQrCodeUrl',
         'authorizationExpiredTime' => 'setAuthorizationExpiredTime',
-        'authorizationAgreement' => 'setAuthorizationAgreement'
+        'authorizationAgreement' => 'setAuthorizationAgreement',
+        'authorizationSubScope' => 'setAuthorizationSubScope'
     ];
 
     /**
@@ -205,7 +209,8 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         'createdSourceList' => 'getCreatedSourceList',
         'authorizationQrCodeUrl' => 'getAuthorizationQrCodeUrl',
         'authorizationExpiredTime' => 'getAuthorizationExpiredTime',
-        'authorizationAgreement' => 'getAuthorizationAgreement'
+        'authorizationAgreement' => 'getAuthorizationAgreement',
+        'authorizationSubScope' => 'getAuthorizationSubScope'
     ];
 
     /**
@@ -287,6 +292,7 @@ class AuthListStruct implements ModelInterface, ArrayAccess
         $this->container['authorizationQrCodeUrl'] = isset($data['authorizationQrCodeUrl']) ? $data['authorizationQrCodeUrl'] : null;
         $this->container['authorizationExpiredTime'] = isset($data['authorizationExpiredTime']) ? $data['authorizationExpiredTime'] : null;
         $this->container['authorizationAgreement'] = isset($data['authorizationAgreement']) ? $data['authorizationAgreement'] : null;
+        $this->container['authorizationSubScope'] = isset($data['authorizationSubScope']) ? $data['authorizationSubScope'] : null;
     }
 
     /**
@@ -765,6 +771,30 @@ class AuthListStruct implements ModelInterface, ArrayAccess
     public function setAuthorizationAgreement($authorizationAgreement)
     {
         $this->container['authorizationAgreement'] = $authorizationAgreement;
+
+        return $this;
+    }
+
+    /**
+     * Gets authorizationSubScope
+     *
+     * @return \TencentAds\Model\V3\WechatChannelsAuthSubScope|mixed
+     */
+    public function getAuthorizationSubScope()
+    {
+        return $this->container['authorizationSubScope'];
+    }
+
+    /**
+     * Sets authorizationSubScope
+     *
+     * @param \TencentAds\Model\V3\WechatChannelsAuthSubScope|mixed $authorizationSubScope authorizationSubScope
+     *
+     * @return $this
+     */
+    public function setAuthorizationSubScope($authorizationSubScope)
+    {
+        $this->container['authorizationSubScope'] = $authorizationSubScope;
 
         return $this;
     }

@@ -78,7 +78,8 @@ class ImagesGetListStruct implements ModelInterface, ArrayAccess
         'status' => '\TencentAds\Model\V3\AdStatus',
         'sampleAspectRatio' => 'string',
         'similarityStatus' => '\TencentAds\Model\V3\SimilarityStatus',
-        'aigcFlag' => '\TencentAds\Model\V3\AigcFlag'
+        'aigcFlag' => '\TencentAds\Model\V3\AigcFlag',
+        'aiDeclaration' => '\TencentAds\Model\V3\AiDeclaration'
     ];
 
     /**
@@ -107,7 +108,8 @@ class ImagesGetListStruct implements ModelInterface, ArrayAccess
         'status' => null,
         'sampleAspectRatio' => null,
         'similarityStatus' => null,
-        'aigcFlag' => null
+        'aigcFlag' => null,
+        'aiDeclaration' => null
     ];
 
     /**
@@ -157,7 +159,8 @@ class ImagesGetListStruct implements ModelInterface, ArrayAccess
         'status' => 'status',
         'sampleAspectRatio' => 'sample_aspect_ratio',
         'similarityStatus' => 'similarity_status',
-        'aigcFlag' => 'aigc_flag'
+        'aigcFlag' => 'aigc_flag',
+        'aiDeclaration' => 'ai_declaration'
     ];
 
     /**
@@ -186,7 +189,8 @@ class ImagesGetListStruct implements ModelInterface, ArrayAccess
         'status' => 'setStatus',
         'sampleAspectRatio' => 'setSampleAspectRatio',
         'similarityStatus' => 'setSimilarityStatus',
-        'aigcFlag' => 'setAigcFlag'
+        'aigcFlag' => 'setAigcFlag',
+        'aiDeclaration' => 'setAiDeclaration'
     ];
 
     /**
@@ -215,7 +219,8 @@ class ImagesGetListStruct implements ModelInterface, ArrayAccess
         'status' => 'getStatus',
         'sampleAspectRatio' => 'getSampleAspectRatio',
         'similarityStatus' => 'getSimilarityStatus',
-        'aigcFlag' => 'getAigcFlag'
+        'aigcFlag' => 'getAigcFlag',
+        'aiDeclaration' => 'getAiDeclaration'
     ];
 
     /**
@@ -299,6 +304,7 @@ class ImagesGetListStruct implements ModelInterface, ArrayAccess
         $this->container['sampleAspectRatio'] = isset($data['sampleAspectRatio']) ? $data['sampleAspectRatio'] : null;
         $this->container['similarityStatus'] = isset($data['similarityStatus']) ? $data['similarityStatus'] : null;
         $this->container['aigcFlag'] = isset($data['aigcFlag']) ? $data['aigcFlag'] : null;
+        $this->container['aiDeclaration'] = isset($data['aiDeclaration']) ? $data['aiDeclaration'] : null;
     }
 
     /**
@@ -825,6 +831,30 @@ class ImagesGetListStruct implements ModelInterface, ArrayAccess
     public function setAigcFlag($aigcFlag)
     {
         $this->container['aigcFlag'] = $aigcFlag;
+
+        return $this;
+    }
+
+    /**
+     * Gets aiDeclaration
+     *
+     * @return \TencentAds\Model\V3\AiDeclaration|mixed
+     */
+    public function getAiDeclaration()
+    {
+        return $this->container['aiDeclaration'];
+    }
+
+    /**
+     * Sets aiDeclaration
+     *
+     * @param \TencentAds\Model\V3\AiDeclaration|mixed $aiDeclaration aiDeclaration
+     *
+     * @return $this
+     */
+    public function setAiDeclaration($aiDeclaration)
+    {
+        $this->container['aiDeclaration'] = $aiDeclaration;
 
         return $this;
     }

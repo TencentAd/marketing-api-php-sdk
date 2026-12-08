@@ -210,7 +210,9 @@ use TencentAds\Container\V3\WalletInvoiceApiContainer;
 use TencentAds\Container\V3\WalletTransferApiContainer;
 use TencentAds\Container\V3\WechatChannelsAccountsApiContainer;
 use TencentAds\Container\V3\WechatChannelsAdAccountApiContainer;
+use TencentAds\Container\V3\WechatChannelsAdAccountCancelLogoutQrcodeApiContainer;
 use TencentAds\Container\V3\WechatChannelsAdAccountCertificationFileApiContainer;
+use TencentAds\Container\V3\WechatChannelsAdAccountLogoutQrcodeApiContainer;
 use TencentAds\Container\V3\WechatChannelsAdAccountValidationApiContainer;
 use TencentAds\Container\V3\WechatChannelsAdAccountWechatBindingApiContainer;
 use TencentAds\Container\V3\WechatChannelsAuthorizationApiContainer;
@@ -231,6 +233,7 @@ use TencentAds\Container\V3\WechatStoreCatalogsApiContainer;
 use TencentAds\Container\V3\WechatStoreProductItemsApiContainer;
 use TencentAds\Container\V3\WecomCustomerAcquisitionLinkApiContainer;
 use TencentAds\Container\V3\WecomDepartmentUserApiContainer;
+use TencentAds\Container\V3\WecomUseridToOpenuseridApiContainer;
 use TencentAds\Container\V3\WildcardsApiContainer;
 use TencentAds\Container\V3\WxGamePlayablePageApiContainer;
 use TencentAds\Container\V3\XijingComplexTemplateApiContainer;
@@ -870,8 +873,14 @@ class App
     /** @var WechatChannelsAdAccountApiContainer */
     public $wechatChannelsAdAccountApiContainer;
 
+    /** @var WechatChannelsAdAccountCancelLogoutQrcodeApiContainer */
+    public $wechatChannelsAdAccountCancelLogoutQrcodeApiContainer;
+
     /** @var WechatChannelsAdAccountCertificationFileApiContainer */
     public $wechatChannelsAdAccountCertificationFileApiContainer;
+
+    /** @var WechatChannelsAdAccountLogoutQrcodeApiContainer */
+    public $wechatChannelsAdAccountLogoutQrcodeApiContainer;
 
     /** @var WechatChannelsAdAccountValidationApiContainer */
     public $wechatChannelsAdAccountValidationApiContainer;
@@ -932,6 +941,9 @@ class App
 
     /** @var WecomDepartmentUserApiContainer */
     public $wecomDepartmentUserApiContainer;
+
+    /** @var WecomUseridToOpenuseridApiContainer */
+    public $wecomUseridToOpenuseridApiContainer;
 
     /** @var WildcardsApiContainer */
     public $wildcardsApiContainer;
@@ -3886,6 +3898,20 @@ class App
 
 
     /**
+     * @return WechatChannelsAdAccountCancelLogoutQrcodeApiContainer
+     */
+    public function wechatChannelsAdAccountCancelLogoutQrcode()
+    {
+        if (empty($this->wechatChannelsAdAccountCancelLogoutQrcodeApiContainer)) {
+            $container = new WechatChannelsAdAccountCancelLogoutQrcodeApiContainer();
+            $container->init($this, $this->getClient());
+            $this->wechatChannelsAdAccountCancelLogoutQrcodeApiContainer = $container;
+        }
+        return $this->wechatChannelsAdAccountCancelLogoutQrcodeApiContainer;
+    }
+
+
+    /**
      * @return WechatChannelsAdAccountCertificationFileApiContainer
      */
     public function wechatChannelsAdAccountCertificationFile()
@@ -3896,6 +3922,20 @@ class App
             $this->wechatChannelsAdAccountCertificationFileApiContainer = $container;
         }
         return $this->wechatChannelsAdAccountCertificationFileApiContainer;
+    }
+
+
+    /**
+     * @return WechatChannelsAdAccountLogoutQrcodeApiContainer
+     */
+    public function wechatChannelsAdAccountLogoutQrcode()
+    {
+        if (empty($this->wechatChannelsAdAccountLogoutQrcodeApiContainer)) {
+            $container = new WechatChannelsAdAccountLogoutQrcodeApiContainer();
+            $container->init($this, $this->getClient());
+            $this->wechatChannelsAdAccountLogoutQrcodeApiContainer = $container;
+        }
+        return $this->wechatChannelsAdAccountLogoutQrcodeApiContainer;
     }
 
 
@@ -4176,6 +4216,20 @@ class App
             $this->wecomDepartmentUserApiContainer = $container;
         }
         return $this->wecomDepartmentUserApiContainer;
+    }
+
+
+    /**
+     * @return WecomUseridToOpenuseridApiContainer
+     */
+    public function wecomUseridToOpenuserid()
+    {
+        if (empty($this->wecomUseridToOpenuseridApiContainer)) {
+            $container = new WecomUseridToOpenuseridApiContainer();
+            $container->init($this, $this->getClient());
+            $this->wecomUseridToOpenuseridApiContainer = $container;
+        }
+        return $this->wecomUseridToOpenuseridApiContainer;
     }
 
 

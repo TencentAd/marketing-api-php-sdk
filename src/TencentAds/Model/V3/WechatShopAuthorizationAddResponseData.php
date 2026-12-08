@@ -62,7 +62,8 @@ class WechatShopAuthorizationAddResponseData implements ModelInterface, ArrayAcc
         'authorizationQrcodeExpiredTime' => 'int',
         'authorizationDescription' => 'string',
         'authorizationAgreement' => 'string',
-        'wechatChannelsShopName' => 'string'
+        'wechatChannelsShopName' => 'string',
+        'wechatChannelsAgreementUrl' => 'string'
     ];
 
     /**
@@ -76,7 +77,8 @@ class WechatShopAuthorizationAddResponseData implements ModelInterface, ArrayAcc
         'authorizationQrcodeExpiredTime' => 'int64',
         'authorizationDescription' => null,
         'authorizationAgreement' => null,
-        'wechatChannelsShopName' => null
+        'wechatChannelsShopName' => null,
+        'wechatChannelsAgreementUrl' => null
     ];
 
     /**
@@ -111,7 +113,8 @@ class WechatShopAuthorizationAddResponseData implements ModelInterface, ArrayAcc
         'authorizationQrcodeExpiredTime' => 'authorization_qrcode_expired_time',
         'authorizationDescription' => 'authorization_description',
         'authorizationAgreement' => 'authorization_agreement',
-        'wechatChannelsShopName' => 'wechat_channels_shop_name'
+        'wechatChannelsShopName' => 'wechat_channels_shop_name',
+        'wechatChannelsAgreementUrl' => 'wechat_channels_agreement_url'
     ];
 
     /**
@@ -125,7 +128,8 @@ class WechatShopAuthorizationAddResponseData implements ModelInterface, ArrayAcc
         'authorizationQrcodeExpiredTime' => 'setAuthorizationQrcodeExpiredTime',
         'authorizationDescription' => 'setAuthorizationDescription',
         'authorizationAgreement' => 'setAuthorizationAgreement',
-        'wechatChannelsShopName' => 'setWechatChannelsShopName'
+        'wechatChannelsShopName' => 'setWechatChannelsShopName',
+        'wechatChannelsAgreementUrl' => 'setWechatChannelsAgreementUrl'
     ];
 
     /**
@@ -139,7 +143,8 @@ class WechatShopAuthorizationAddResponseData implements ModelInterface, ArrayAcc
         'authorizationQrcodeExpiredTime' => 'getAuthorizationQrcodeExpiredTime',
         'authorizationDescription' => 'getAuthorizationDescription',
         'authorizationAgreement' => 'getAuthorizationAgreement',
-        'wechatChannelsShopName' => 'getWechatChannelsShopName'
+        'wechatChannelsShopName' => 'getWechatChannelsShopName',
+        'wechatChannelsAgreementUrl' => 'getWechatChannelsAgreementUrl'
     ];
 
     /**
@@ -208,6 +213,7 @@ class WechatShopAuthorizationAddResponseData implements ModelInterface, ArrayAcc
         $this->container['authorizationDescription'] = isset($data['authorizationDescription']) ? $data['authorizationDescription'] : null;
         $this->container['authorizationAgreement'] = isset($data['authorizationAgreement']) ? $data['authorizationAgreement'] : null;
         $this->container['wechatChannelsShopName'] = isset($data['wechatChannelsShopName']) ? $data['wechatChannelsShopName'] : null;
+        $this->container['wechatChannelsAgreementUrl'] = isset($data['wechatChannelsAgreementUrl']) ? $data['wechatChannelsAgreementUrl'] : null;
     }
 
     /**
@@ -374,6 +380,30 @@ class WechatShopAuthorizationAddResponseData implements ModelInterface, ArrayAcc
     public function setWechatChannelsShopName($wechatChannelsShopName)
     {
         $this->container['wechatChannelsShopName'] = $wechatChannelsShopName;
+
+        return $this;
+    }
+
+    /**
+     * Gets wechatChannelsAgreementUrl
+     *
+     * @return string|mixed
+     */
+    public function getWechatChannelsAgreementUrl()
+    {
+        return $this->container['wechatChannelsAgreementUrl'];
+    }
+
+    /**
+     * Sets wechatChannelsAgreementUrl
+     *
+     * @param string|mixed $wechatChannelsAgreementUrl wechatChannelsAgreementUrl
+     *
+     * @return $this
+     */
+    public function setWechatChannelsAgreementUrl($wechatChannelsAgreementUrl)
+    {
+        $this->container['wechatChannelsAgreementUrl'] = $wechatChannelsAgreementUrl;
 
         return $this;
     }

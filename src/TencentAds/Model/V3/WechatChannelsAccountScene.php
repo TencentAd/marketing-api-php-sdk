@@ -48,6 +48,7 @@ class WechatChannelsAccountScene
     const LIVE_AD = 'WECHAT_CHANNELS_ACCOUNT_SECNE_LIVE_AD';
     const FEEDS_CREATIVE = 'WECHAT_CHANNELS_ACCOUNT_SECNE_FEEDS_CREATIVE';
     const VIDEO_NATIVE_CONTENT_CREATIVE = 'WECHAT_CHANNELS_ACCOUNT_SECNE_VIDEO_NATIVE_CONTENT_CREATIVE';
+    const PROGRAM_CREATIVE = 'WECHAT_CHANNELS_ACCOUNT_SECNE_PROGRAM_CREATIVE';
     
     /**
      * Gets allowable values of the enum
@@ -60,6 +61,7 @@ class WechatChannelsAccountScene
             self::LIVE_AD,
             self::FEEDS_CREATIVE,
             self::VIDEO_NATIVE_CONTENT_CREATIVE,
+            self::PROGRAM_CREATIVE,
         ];
     }
 }

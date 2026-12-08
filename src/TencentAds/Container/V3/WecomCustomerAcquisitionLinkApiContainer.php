@@ -62,6 +62,40 @@ class WecomCustomerAcquisitionLinkApiContainer extends ApiContainer
 
 
     /**
+     * Handle WecomCustomerAcquisitionLinkApi wecomCustomerAcquisitionLinkDelete function
+     * @param array params
+     * @return mixed
+     * @throws \TencentAds\ApiException
+     * @throws \TencentAds\Exception\TencentAdsResponseException
+     */
+    public function delete(array $params = [])
+    {
+        return $this->handleMiddleware('delete', $params, function(MiddlewareRequest $request) {
+            $params = $request->getApiMethodArguments();
+            $data = $params;
+            $response = $this->apiInstance->wecomCustomerAcquisitionLinkDelete($data);
+            return $this->handleResponse($response);
+        });
+    }
+
+
+    /**
+     * Handle WecomCustomerAcquisitionLinkApi wecomCustomerAcquisitionLinkDeleteAsync function
+     * @param array params
+     * @return \GuzzleHttp\Promise\PromiseInterface
+     */
+    public function deleteAsync(array $params = [])
+    {
+        return $this->handleMiddleware('delete', $params, function(MiddlewareRequest $request) {
+            $params = $request->getApiMethodArguments();
+            $data = $params;
+            $response = $this->apiInstance->wecomCustomerAcquisitionLinkDeleteAsync($data);
+            return $response;
+        });
+    }
+
+
+    /**
      * Handle WecomCustomerAcquisitionLinkApi wecomCustomerAcquisitionLinkGet function
      * @param array params
      * @return mixed

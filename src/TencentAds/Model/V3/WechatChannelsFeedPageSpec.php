@@ -61,7 +61,7 @@ class WechatChannelsFeedPageSpec implements ModelInterface, ArrayAccess
         'feedId' => 'string',
         'actionButton' => '\TencentAds\Model\V3\ActionButtonStructForWechatChannelsFeedPageSpec',
         'wechatChannelsAccountId' => 'string',
-        'exportNativeDramaId' => 'string',
+        'nativeDramaId' => 'string',
         'nativeDramaSortId' => 'int'
     ];
 
@@ -74,7 +74,7 @@ class WechatChannelsFeedPageSpec implements ModelInterface, ArrayAccess
         'feedId' => null,
         'actionButton' => null,
         'wechatChannelsAccountId' => null,
-        'exportNativeDramaId' => null,
+        'nativeDramaId' => null,
         'nativeDramaSortId' => 'int64'
     ];
 
@@ -108,7 +108,7 @@ class WechatChannelsFeedPageSpec implements ModelInterface, ArrayAccess
         'feedId' => 'feed_id',
         'actionButton' => 'action_button',
         'wechatChannelsAccountId' => 'wechat_channels_account_id',
-        'exportNativeDramaId' => 'export_native_drama_id',
+        'nativeDramaId' => 'native_drama_id',
         'nativeDramaSortId' => 'native_drama_sort_id'
     ];
 
@@ -121,7 +121,7 @@ class WechatChannelsFeedPageSpec implements ModelInterface, ArrayAccess
         'feedId' => 'setFeedId',
         'actionButton' => 'setActionButton',
         'wechatChannelsAccountId' => 'setWechatChannelsAccountId',
-        'exportNativeDramaId' => 'setExportNativeDramaId',
+        'nativeDramaId' => 'setNativeDramaId',
         'nativeDramaSortId' => 'setNativeDramaSortId'
     ];
 
@@ -134,7 +134,7 @@ class WechatChannelsFeedPageSpec implements ModelInterface, ArrayAccess
         'feedId' => 'getFeedId',
         'actionButton' => 'getActionButton',
         'wechatChannelsAccountId' => 'getWechatChannelsAccountId',
-        'exportNativeDramaId' => 'getExportNativeDramaId',
+        'nativeDramaId' => 'getNativeDramaId',
         'nativeDramaSortId' => 'getNativeDramaSortId'
     ];
 
@@ -201,7 +201,7 @@ class WechatChannelsFeedPageSpec implements ModelInterface, ArrayAccess
         $this->container['feedId'] = isset($data['feedId']) ? $data['feedId'] : null;
         $this->container['actionButton'] = isset($data['actionButton']) ? $data['actionButton'] : null;
         $this->container['wechatChannelsAccountId'] = isset($data['wechatChannelsAccountId']) ? $data['wechatChannelsAccountId'] : null;
-        $this->container['exportNativeDramaId'] = isset($data['exportNativeDramaId']) ? $data['exportNativeDramaId'] : null;
+        $this->container['nativeDramaId'] = isset($data['nativeDramaId']) ? $data['nativeDramaId'] : null;
         $this->container['nativeDramaSortId'] = isset($data['nativeDramaSortId']) ? $data['nativeDramaSortId'] : null;
     }
 
@@ -302,25 +302,25 @@ class WechatChannelsFeedPageSpec implements ModelInterface, ArrayAccess
     }
 
     /**
-     * Gets exportNativeDramaId
+     * Gets nativeDramaId
      *
      * @return string|mixed
      */
-    public function getExportNativeDramaId()
+    public function getNativeDramaId()
     {
-        return $this->container['exportNativeDramaId'];
+        return $this->container['nativeDramaId'];
     }
 
     /**
-     * Sets exportNativeDramaId
+     * Sets nativeDramaId
      *
-     * @param string|mixed $exportNativeDramaId exportNativeDramaId
+     * @param string|mixed $nativeDramaId nativeDramaId
      *
      * @return $this
      */
-    public function setExportNativeDramaId($exportNativeDramaId)
+    public function setNativeDramaId($nativeDramaId)
     {
-        $this->container['exportNativeDramaId'] = $exportNativeDramaId;
+        $this->container['nativeDramaId'] = $nativeDramaId;
 
         return $this;
     }

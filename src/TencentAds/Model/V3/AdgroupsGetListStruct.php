@@ -137,7 +137,8 @@ class AdgroupsGetListStruct implements ModelInterface, ArrayAccess
         'industryValueExplore' => '\TencentAds\Model\V3\IndustryValueExplore',
         'enableSteadyExploration' => 'bool',
         'adxRealtimeType' => '\TencentAds\Model\V3\AdxRealtimeType',
-        'smartTargetingStatus' => '\TencentAds\Model\V3\SmartTargetingStatus'
+        'smartTargetingStatus' => '\TencentAds\Model\V3\SmartTargetingStatus',
+        'nineImagesExpansion' => '\TencentAds\Model\V3\NineImagesExpansion'
     ];
 
     /**
@@ -225,7 +226,8 @@ class AdgroupsGetListStruct implements ModelInterface, ArrayAccess
         'industryValueExplore' => null,
         'enableSteadyExploration' => null,
         'adxRealtimeType' => null,
-        'smartTargetingStatus' => null
+        'smartTargetingStatus' => null,
+        'nineImagesExpansion' => null
     ];
 
     /**
@@ -334,7 +336,8 @@ class AdgroupsGetListStruct implements ModelInterface, ArrayAccess
         'industryValueExplore' => 'industry_value_explore',
         'enableSteadyExploration' => 'enable_steady_exploration',
         'adxRealtimeType' => 'adx_realtime_type',
-        'smartTargetingStatus' => 'smart_targeting_status'
+        'smartTargetingStatus' => 'smart_targeting_status',
+        'nineImagesExpansion' => 'nine_images_expansion'
     ];
 
     /**
@@ -422,7 +425,8 @@ class AdgroupsGetListStruct implements ModelInterface, ArrayAccess
         'industryValueExplore' => 'setIndustryValueExplore',
         'enableSteadyExploration' => 'setEnableSteadyExploration',
         'adxRealtimeType' => 'setAdxRealtimeType',
-        'smartTargetingStatus' => 'setSmartTargetingStatus'
+        'smartTargetingStatus' => 'setSmartTargetingStatus',
+        'nineImagesExpansion' => 'setNineImagesExpansion'
     ];
 
     /**
@@ -510,7 +514,8 @@ class AdgroupsGetListStruct implements ModelInterface, ArrayAccess
         'industryValueExplore' => 'getIndustryValueExplore',
         'enableSteadyExploration' => 'getEnableSteadyExploration',
         'adxRealtimeType' => 'getAdxRealtimeType',
-        'smartTargetingStatus' => 'getSmartTargetingStatus'
+        'smartTargetingStatus' => 'getSmartTargetingStatus',
+        'nineImagesExpansion' => 'getNineImagesExpansion'
     ];
 
     /**
@@ -653,6 +658,7 @@ class AdgroupsGetListStruct implements ModelInterface, ArrayAccess
         $this->container['enableSteadyExploration'] = isset($data['enableSteadyExploration']) ? $data['enableSteadyExploration'] : null;
         $this->container['adxRealtimeType'] = isset($data['adxRealtimeType']) ? $data['adxRealtimeType'] : null;
         $this->container['smartTargetingStatus'] = isset($data['smartTargetingStatus']) ? $data['smartTargetingStatus'] : null;
+        $this->container['nineImagesExpansion'] = isset($data['nineImagesExpansion']) ? $data['nineImagesExpansion'] : null;
     }
 
     /**
@@ -2595,6 +2601,30 @@ class AdgroupsGetListStruct implements ModelInterface, ArrayAccess
     public function setSmartTargetingStatus($smartTargetingStatus)
     {
         $this->container['smartTargetingStatus'] = $smartTargetingStatus;
+
+        return $this;
+    }
+
+    /**
+     * Gets nineImagesExpansion
+     *
+     * @return \TencentAds\Model\V3\NineImagesExpansion|mixed
+     */
+    public function getNineImagesExpansion()
+    {
+        return $this->container['nineImagesExpansion'];
+    }
+
+    /**
+     * Sets nineImagesExpansion
+     *
+     * @param \TencentAds\Model\V3\NineImagesExpansion|mixed $nineImagesExpansion nineImagesExpansion
+     *
+     * @return $this
+     */
+    public function setNineImagesExpansion($nineImagesExpansion)
+    {
+        $this->container['nineImagesExpansion'] = $nineImagesExpansion;
 
         return $this;
     }

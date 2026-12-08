@@ -60,7 +60,8 @@ class AuthSpec implements ModelInterface, ArrayAccess
     protected static $swaggerTypes = [
         'certificationList' => '\TencentAds\Model\Certification[]',
         'relationship' => '\TencentAds\Model\PromotedObjectAuthRelationship',
-        'authScope' => '\TencentAds\Model\WechatAuthScope'
+        'authScope' => '\TencentAds\Model\WechatAuthScope',
+        'authSubScope' => '\TencentAds\Model\WechatAuthSubScope'
     ];
 
     /**
@@ -71,7 +72,8 @@ class AuthSpec implements ModelInterface, ArrayAccess
     protected static $swaggerFormats = [
         'certificationList' => null,
         'relationship' => null,
-        'authScope' => null
+        'authScope' => null,
+        'authSubScope' => null
     ];
 
     /**
@@ -103,7 +105,8 @@ class AuthSpec implements ModelInterface, ArrayAccess
     protected static $attributeMap = [
         'certificationList' => 'certification_list',
         'relationship' => 'relationship',
-        'authScope' => 'auth_scope'
+        'authScope' => 'auth_scope',
+        'authSubScope' => 'auth_sub_scope'
     ];
 
     /**
@@ -114,7 +117,8 @@ class AuthSpec implements ModelInterface, ArrayAccess
     protected static $setters = [
         'certificationList' => 'setCertificationList',
         'relationship' => 'setRelationship',
-        'authScope' => 'setAuthScope'
+        'authScope' => 'setAuthScope',
+        'authSubScope' => 'setAuthSubScope'
     ];
 
     /**
@@ -125,7 +129,8 @@ class AuthSpec implements ModelInterface, ArrayAccess
     protected static $getters = [
         'certificationList' => 'getCertificationList',
         'relationship' => 'getRelationship',
-        'authScope' => 'getAuthScope'
+        'authScope' => 'getAuthScope',
+        'authSubScope' => 'getAuthSubScope'
     ];
 
     /**
@@ -191,6 +196,7 @@ class AuthSpec implements ModelInterface, ArrayAccess
         $this->container['certificationList'] = isset($data['certificationList']) ? $data['certificationList'] : null;
         $this->container['relationship'] = isset($data['relationship']) ? $data['relationship'] : null;
         $this->container['authScope'] = isset($data['authScope']) ? $data['authScope'] : null;
+        $this->container['authSubScope'] = isset($data['authSubScope']) ? $data['authSubScope'] : null;
     }
 
     /**
@@ -285,6 +291,30 @@ class AuthSpec implements ModelInterface, ArrayAccess
     public function setAuthScope($authScope)
     {
         $this->container['authScope'] = $authScope;
+
+        return $this;
+    }
+
+    /**
+     * Gets authSubScope
+     *
+     * @return \TencentAds\Model\WechatAuthSubScope|mixed
+     */
+    public function getAuthSubScope()
+    {
+        return $this->container['authSubScope'];
+    }
+
+    /**
+     * Sets authSubScope
+     *
+     * @param \TencentAds\Model\WechatAuthSubScope|mixed $authSubScope authSubScope
+     *
+     * @return $this
+     */
+    public function setAuthSubScope($authSubScope)
+    {
+        $this->container['authSubScope'] = $authSubScope;
 
         return $this;
     }

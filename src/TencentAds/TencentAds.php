@@ -33,7 +33,7 @@ class TencentAds extends Tools
      * SDK version
      * @var string
      */
-    protected $version = '1.1.141';
+    protected $version = '1.1.146';
 
     /**
      * SDK version

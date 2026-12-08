@@ -47,8 +47,9 @@ class ChannelsUserpageobjectsApiContainer extends ApiContainer
             $adContext = isset($params['ad_context']) ? $params['ad_context'] : null;
             $componentTypeList = isset($params['component_type_list']) ? $params['component_type_list'] : null;
             $componentUuid = isset($params['component_uuid']) ? $params['component_uuid'] : null;
+            $filtering = isset($params['filtering']) ? $params['filtering'] : null;
             $fields = isset($params['fields']) ? $params['fields'] : null;
-            $response = $this->apiInstance->channelsUserpageobjectsGet($accountId, $finderUsername, $nickname, $lastBuffer, $count, $wechatChannelsAccountId, $adContext, $componentTypeList, $componentUuid, $fields);
+            $response = $this->apiInstance->channelsUserpageobjectsGet($accountId, $finderUsername, $nickname, $lastBuffer, $count, $wechatChannelsAccountId, $adContext, $componentTypeList, $componentUuid, $filtering, $fields);
             return $this->handleResponse($response);
         });
     }
@@ -72,8 +73,9 @@ class ChannelsUserpageobjectsApiContainer extends ApiContainer
             $adContext = isset($params['ad_context']) ? $params['ad_context'] : null;
             $componentTypeList = isset($params['component_type_list']) ? $params['component_type_list'] : null;
             $componentUuid = isset($params['component_uuid']) ? $params['component_uuid'] : null;
+            $filtering = isset($params['filtering']) ? $params['filtering'] : null;
             $fields = isset($params['fields']) ? $params['fields'] : null;
-            $response = $this->apiInstance->channelsUserpageobjectsGetAsync($accountId, $finderUsername, $nickname, $lastBuffer, $count, $wechatChannelsAccountId, $adContext, $componentTypeList, $componentUuid, $fields);
+            $response = $this->apiInstance->channelsUserpageobjectsGetAsync($accountId, $finderUsername, $nickname, $lastBuffer, $count, $wechatChannelsAccountId, $adContext, $componentTypeList, $componentUuid, $filtering, $fields);
             return $response;
         });
     }

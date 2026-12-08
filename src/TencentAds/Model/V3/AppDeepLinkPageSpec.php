@@ -66,7 +66,8 @@ class AppDeepLinkPageSpec implements ModelInterface, ArrayAccess
         'mpaAndroidDeepLinkWildcardUrl' => 'string',
         'mpaIosDeepLinkWildcardUrl' => 'string',
         'mpaUniversalLinkWildcardUrl' => 'string',
-        'deepLinkUrl' => 'string'
+        'deepLinkUrl' => 'string',
+        'secondaryAppDeepLinkData' => '\TencentAds\Model\V3\SecondaryAppDeepLinkStruct'
     ];
 
     /**
@@ -83,7 +84,8 @@ class AppDeepLinkPageSpec implements ModelInterface, ArrayAccess
         'mpaAndroidDeepLinkWildcardUrl' => null,
         'mpaIosDeepLinkWildcardUrl' => null,
         'mpaUniversalLinkWildcardUrl' => null,
-        'deepLinkUrl' => null
+        'deepLinkUrl' => null,
+        'secondaryAppDeepLinkData' => null
     ];
 
     /**
@@ -121,7 +123,8 @@ class AppDeepLinkPageSpec implements ModelInterface, ArrayAccess
         'mpaAndroidDeepLinkWildcardUrl' => 'mpa_android_deep_link_wildcard_url',
         'mpaIosDeepLinkWildcardUrl' => 'mpa_ios_deep_link_wildcard_url',
         'mpaUniversalLinkWildcardUrl' => 'mpa_universal_link_wildcard_url',
-        'deepLinkUrl' => 'deep_link_url'
+        'deepLinkUrl' => 'deep_link_url',
+        'secondaryAppDeepLinkData' => 'secondary_app_deep_link_data'
     ];
 
     /**
@@ -138,7 +141,8 @@ class AppDeepLinkPageSpec implements ModelInterface, ArrayAccess
         'mpaAndroidDeepLinkWildcardUrl' => 'setMpaAndroidDeepLinkWildcardUrl',
         'mpaIosDeepLinkWildcardUrl' => 'setMpaIosDeepLinkWildcardUrl',
         'mpaUniversalLinkWildcardUrl' => 'setMpaUniversalLinkWildcardUrl',
-        'deepLinkUrl' => 'setDeepLinkUrl'
+        'deepLinkUrl' => 'setDeepLinkUrl',
+        'secondaryAppDeepLinkData' => 'setSecondaryAppDeepLinkData'
     ];
 
     /**
@@ -155,7 +159,8 @@ class AppDeepLinkPageSpec implements ModelInterface, ArrayAccess
         'mpaAndroidDeepLinkWildcardUrl' => 'getMpaAndroidDeepLinkWildcardUrl',
         'mpaIosDeepLinkWildcardUrl' => 'getMpaIosDeepLinkWildcardUrl',
         'mpaUniversalLinkWildcardUrl' => 'getMpaUniversalLinkWildcardUrl',
-        'deepLinkUrl' => 'getDeepLinkUrl'
+        'deepLinkUrl' => 'getDeepLinkUrl',
+        'secondaryAppDeepLinkData' => 'getSecondaryAppDeepLinkData'
     ];
 
     /**
@@ -227,6 +232,7 @@ class AppDeepLinkPageSpec implements ModelInterface, ArrayAccess
         $this->container['mpaIosDeepLinkWildcardUrl'] = isset($data['mpaIosDeepLinkWildcardUrl']) ? $data['mpaIosDeepLinkWildcardUrl'] : null;
         $this->container['mpaUniversalLinkWildcardUrl'] = isset($data['mpaUniversalLinkWildcardUrl']) ? $data['mpaUniversalLinkWildcardUrl'] : null;
         $this->container['deepLinkUrl'] = isset($data['deepLinkUrl']) ? $data['deepLinkUrl'] : null;
+        $this->container['secondaryAppDeepLinkData'] = isset($data['secondaryAppDeepLinkData']) ? $data['secondaryAppDeepLinkData'] : null;
     }
 
     /**
@@ -465,6 +471,30 @@ class AppDeepLinkPageSpec implements ModelInterface, ArrayAccess
     public function setDeepLinkUrl($deepLinkUrl)
     {
         $this->container['deepLinkUrl'] = $deepLinkUrl;
+
+        return $this;
+    }
+
+    /**
+     * Gets secondaryAppDeepLinkData
+     *
+     * @return \TencentAds\Model\V3\SecondaryAppDeepLinkStruct|mixed
+     */
+    public function getSecondaryAppDeepLinkData()
+    {
+        return $this->container['secondaryAppDeepLinkData'];
+    }
+
+    /**
+     * Sets secondaryAppDeepLinkData
+     *
+     * @param \TencentAds\Model\V3\SecondaryAppDeepLinkStruct|mixed $secondaryAppDeepLinkData secondaryAppDeepLinkData
+     *
+     * @return $this
+     */
+    public function setSecondaryAppDeepLinkData($secondaryAppDeepLinkData)
+    {
+        $this->container['secondaryAppDeepLinkData'] = $secondaryAppDeepLinkData;
 
         return $this;
     }

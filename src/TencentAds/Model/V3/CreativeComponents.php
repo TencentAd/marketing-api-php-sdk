@@ -101,7 +101,9 @@ class CreativeComponents implements ModelInterface, ArrayAccess
         'rewardedBrowse' => '\TencentAds\Model\V3\RewardedBrowseComponent[]',
         'channelsBrand' => '\TencentAds\Model\V3\BrandComponent[]',
         'mdpaTitle' => '\TencentAds\Model\V3\MdpaTitleComponent[]',
-        'mdpaDescription' => '\TencentAds\Model\V3\MdpaDescriptionComponent[]'
+        'mdpaDescription' => '\TencentAds\Model\V3\MdpaDescriptionComponent[]',
+        'activityCard' => '\TencentAds\Model\V3\ActivityCardComponent[]',
+        'brandWall' => '\TencentAds\Model\V3\BrandWallComponent[]'
     ];
 
     /**
@@ -153,7 +155,9 @@ class CreativeComponents implements ModelInterface, ArrayAccess
         'rewardedBrowse' => null,
         'channelsBrand' => null,
         'mdpaTitle' => null,
-        'mdpaDescription' => null
+        'mdpaDescription' => null,
+        'activityCard' => null,
+        'brandWall' => null
     ];
 
     /**
@@ -226,7 +230,9 @@ class CreativeComponents implements ModelInterface, ArrayAccess
         'rewardedBrowse' => 'rewarded_browse',
         'channelsBrand' => 'channels_brand',
         'mdpaTitle' => 'mdpa_title',
-        'mdpaDescription' => 'mdpa_description'
+        'mdpaDescription' => 'mdpa_description',
+        'activityCard' => 'activity_card',
+        'brandWall' => 'brand_wall'
     ];
 
     /**
@@ -278,7 +284,9 @@ class CreativeComponents implements ModelInterface, ArrayAccess
         'rewardedBrowse' => 'setRewardedBrowse',
         'channelsBrand' => 'setChannelsBrand',
         'mdpaTitle' => 'setMdpaTitle',
-        'mdpaDescription' => 'setMdpaDescription'
+        'mdpaDescription' => 'setMdpaDescription',
+        'activityCard' => 'setActivityCard',
+        'brandWall' => 'setBrandWall'
     ];
 
     /**
@@ -330,7 +338,9 @@ class CreativeComponents implements ModelInterface, ArrayAccess
         'rewardedBrowse' => 'getRewardedBrowse',
         'channelsBrand' => 'getChannelsBrand',
         'mdpaTitle' => 'getMdpaTitle',
-        'mdpaDescription' => 'getMdpaDescription'
+        'mdpaDescription' => 'getMdpaDescription',
+        'activityCard' => 'getActivityCard',
+        'brandWall' => 'getBrandWall'
     ];
 
     /**
@@ -437,6 +447,8 @@ class CreativeComponents implements ModelInterface, ArrayAccess
         $this->container['channelsBrand'] = isset($data['channelsBrand']) ? $data['channelsBrand'] : null;
         $this->container['mdpaTitle'] = isset($data['mdpaTitle']) ? $data['mdpaTitle'] : null;
         $this->container['mdpaDescription'] = isset($data['mdpaDescription']) ? $data['mdpaDescription'] : null;
+        $this->container['activityCard'] = isset($data['activityCard']) ? $data['activityCard'] : null;
+        $this->container['brandWall'] = isset($data['brandWall']) ? $data['brandWall'] : null;
     }
 
     /**
@@ -1515,6 +1527,54 @@ class CreativeComponents implements ModelInterface, ArrayAccess
     public function setMdpaDescription($mdpaDescription)
     {
         $this->container['mdpaDescription'] = $mdpaDescription;
+
+        return $this;
+    }
+
+    /**
+     * Gets activityCard
+     *
+     * @return \TencentAds\Model\V3\ActivityCardComponent[]|mixed
+     */
+    public function getActivityCard()
+    {
+        return $this->container['activityCard'];
+    }
+
+    /**
+     * Sets activityCard
+     *
+     * @param \TencentAds\Model\V3\ActivityCardComponent[]|mixed $activityCard activityCard
+     *
+     * @return $this
+     */
+    public function setActivityCard($activityCard)
+    {
+        $this->container['activityCard'] = $activityCard;
+
+        return $this;
+    }
+
+    /**
+     * Gets brandWall
+     *
+     * @return \TencentAds\Model\V3\BrandWallComponent[]|mixed
+     */
+    public function getBrandWall()
+    {
+        return $this->container['brandWall'];
+    }
+
+    /**
+     * Sets brandWall
+     *
+     * @param \TencentAds\Model\V3\BrandWallComponent[]|mixed $brandWall brandWall
+     *
+     * @return $this
+     */
+    public function setBrandWall($brandWall)
+    {
+        $this->container['brandWall'] = $brandWall;
 
         return $this;
     }

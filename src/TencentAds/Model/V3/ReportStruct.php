@@ -961,6 +961,7 @@ class ReportStruct implements ModelInterface, ArrayAccess
         'mixIncomeRoi7d' => 'double',
         'mixIncomeRoi14d' => 'double',
         'mixIncomeRoi' => 'double',
+        'sliderUv' => 'int',
         'adgroupId' => 'int',
         'adgroupName' => 'string',
         'dynamicCreativeId' => 'int',
@@ -1900,6 +1901,7 @@ class ReportStruct implements ModelInterface, ArrayAccess
         'mixIncomeRoi7d' => 'double',
         'mixIncomeRoi14d' => 'double',
         'mixIncomeRoi' => 'double',
+        'sliderUv' => 'int64',
         'adgroupId' => 'int64',
         'adgroupName' => null,
         'dynamicCreativeId' => 'int64',
@@ -2860,6 +2862,7 @@ class ReportStruct implements ModelInterface, ArrayAccess
         'mixIncomeRoi7d' => 'mix_income_roi_7d',
         'mixIncomeRoi14d' => 'mix_income_roi_14d',
         'mixIncomeRoi' => 'mix_income_roi',
+        'sliderUv' => 'slider_uv',
         'adgroupId' => 'adgroup_id',
         'adgroupName' => 'adgroup_name',
         'dynamicCreativeId' => 'dynamic_creative_id',
@@ -3799,6 +3802,7 @@ class ReportStruct implements ModelInterface, ArrayAccess
         'mixIncomeRoi7d' => 'setMixIncomeRoi7d',
         'mixIncomeRoi14d' => 'setMixIncomeRoi14d',
         'mixIncomeRoi' => 'setMixIncomeRoi',
+        'sliderUv' => 'setSliderUv',
         'adgroupId' => 'setAdgroupId',
         'adgroupName' => 'setAdgroupName',
         'dynamicCreativeId' => 'setDynamicCreativeId',
@@ -4738,6 +4742,7 @@ class ReportStruct implements ModelInterface, ArrayAccess
         'mixIncomeRoi7d' => 'getMixIncomeRoi7d',
         'mixIncomeRoi14d' => 'getMixIncomeRoi14d',
         'mixIncomeRoi' => 'getMixIncomeRoi',
+        'sliderUv' => 'getSliderUv',
         'adgroupId' => 'getAdgroupId',
         'adgroupName' => 'getAdgroupName',
         'dynamicCreativeId' => 'getDynamicCreativeId',
@@ -5731,6 +5736,7 @@ class ReportStruct implements ModelInterface, ArrayAccess
         $this->container['mixIncomeRoi7d'] = isset($data['mixIncomeRoi7d']) ? $data['mixIncomeRoi7d'] : null;
         $this->container['mixIncomeRoi14d'] = isset($data['mixIncomeRoi14d']) ? $data['mixIncomeRoi14d'] : null;
         $this->container['mixIncomeRoi'] = isset($data['mixIncomeRoi']) ? $data['mixIncomeRoi'] : null;
+        $this->container['sliderUv'] = isset($data['sliderUv']) ? $data['sliderUv'] : null;
         $this->container['adgroupId'] = isset($data['adgroupId']) ? $data['adgroupId'] : null;
         $this->container['adgroupName'] = isset($data['adgroupName']) ? $data['adgroupName'] : null;
         $this->container['dynamicCreativeId'] = isset($data['dynamicCreativeId']) ? $data['dynamicCreativeId'] : null;
@@ -27453,6 +27459,30 @@ class ReportStruct implements ModelInterface, ArrayAccess
     public function setMixIncomeRoi($mixIncomeRoi)
     {
         $this->container['mixIncomeRoi'] = $mixIncomeRoi;
+
+        return $this;
+    }
+
+    /**
+     * Gets sliderUv
+     *
+     * @return int|mixed
+     */
+    public function getSliderUv()
+    {
+        return $this->container['sliderUv'];
+    }
+
+    /**
+     * Sets sliderUv
+     *
+     * @param int|mixed $sliderUv sliderUv
+     *
+     * @return $this
+     */
+    public function setSliderUv($sliderUv)
+    {
+        $this->container['sliderUv'] = $sliderUv;
 
         return $this;
     }

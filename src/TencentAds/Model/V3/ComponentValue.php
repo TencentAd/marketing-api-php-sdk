@@ -92,6 +92,7 @@ class ComponentValue implements ModelInterface, ArrayAccess
         'miniCardLink' => '\TencentAds\Model\V3\MiniCardLinkComponent',
         'floatingZoneList' => '\TencentAds\Model\V3\FloatingZoneListComponent',
         'videoChannelsContent' => '\TencentAds\Model\V3\VideoChannelsContentComponent',
+        'audio' => '\TencentAds\Model\V3\AudioComponent',
         'wechatShopActivity' => '\TencentAds\Model\V3\WechatShopActivityComponent',
         'wxgameDirectPage' => '\TencentAds\Model\V3\WxgameDirectPageComponent',
         'videoList' => '\TencentAds\Model\V3\VideoListComponent',
@@ -99,7 +100,9 @@ class ComponentValue implements ModelInterface, ArrayAccess
         'doctorCard' => '\TencentAds\Model\V3\DoctorCardComponent',
         'rewardedBrowse' => '\TencentAds\Model\V3\RewardedBrowseComponent',
         'mdpaTitle' => '\TencentAds\Model\V3\MdpaTitleComponent',
-        'mdpaDescription' => '\TencentAds\Model\V3\MdpaDescriptionComponent'
+        'mdpaDescription' => '\TencentAds\Model\V3\MdpaDescriptionComponent',
+        'activityCard' => '\TencentAds\Model\V3\ActivityCardComponent',
+        'brandWall' => '\TencentAds\Model\V3\BrandWallComponent'
     ];
 
     /**
@@ -142,6 +145,7 @@ class ComponentValue implements ModelInterface, ArrayAccess
         'miniCardLink' => null,
         'floatingZoneList' => null,
         'videoChannelsContent' => null,
+        'audio' => null,
         'wechatShopActivity' => null,
         'wxgameDirectPage' => null,
         'videoList' => null,
@@ -149,7 +153,9 @@ class ComponentValue implements ModelInterface, ArrayAccess
         'doctorCard' => null,
         'rewardedBrowse' => null,
         'mdpaTitle' => null,
-        'mdpaDescription' => null
+        'mdpaDescription' => null,
+        'activityCard' => null,
+        'brandWall' => null
     ];
 
     /**
@@ -213,6 +219,7 @@ class ComponentValue implements ModelInterface, ArrayAccess
         'miniCardLink' => 'mini_card_link',
         'floatingZoneList' => 'floating_zone_list',
         'videoChannelsContent' => 'video_channels_content',
+        'audio' => 'audio',
         'wechatShopActivity' => 'wechat_shop_activity',
         'wxgameDirectPage' => 'wxgame_direct_page',
         'videoList' => 'video_list',
@@ -220,7 +227,9 @@ class ComponentValue implements ModelInterface, ArrayAccess
         'doctorCard' => 'doctor_card',
         'rewardedBrowse' => 'rewarded_browse',
         'mdpaTitle' => 'mdpa_title',
-        'mdpaDescription' => 'mdpa_description'
+        'mdpaDescription' => 'mdpa_description',
+        'activityCard' => 'activity_card',
+        'brandWall' => 'brand_wall'
     ];
 
     /**
@@ -263,6 +272,7 @@ class ComponentValue implements ModelInterface, ArrayAccess
         'miniCardLink' => 'setMiniCardLink',
         'floatingZoneList' => 'setFloatingZoneList',
         'videoChannelsContent' => 'setVideoChannelsContent',
+        'audio' => 'setAudio',
         'wechatShopActivity' => 'setWechatShopActivity',
         'wxgameDirectPage' => 'setWxgameDirectPage',
         'videoList' => 'setVideoList',
@@ -270,7 +280,9 @@ class ComponentValue implements ModelInterface, ArrayAccess
         'doctorCard' => 'setDoctorCard',
         'rewardedBrowse' => 'setRewardedBrowse',
         'mdpaTitle' => 'setMdpaTitle',
-        'mdpaDescription' => 'setMdpaDescription'
+        'mdpaDescription' => 'setMdpaDescription',
+        'activityCard' => 'setActivityCard',
+        'brandWall' => 'setBrandWall'
     ];
 
     /**
@@ -313,6 +325,7 @@ class ComponentValue implements ModelInterface, ArrayAccess
         'miniCardLink' => 'getMiniCardLink',
         'floatingZoneList' => 'getFloatingZoneList',
         'videoChannelsContent' => 'getVideoChannelsContent',
+        'audio' => 'getAudio',
         'wechatShopActivity' => 'getWechatShopActivity',
         'wxgameDirectPage' => 'getWxgameDirectPage',
         'videoList' => 'getVideoList',
@@ -320,7 +333,9 @@ class ComponentValue implements ModelInterface, ArrayAccess
         'doctorCard' => 'getDoctorCard',
         'rewardedBrowse' => 'getRewardedBrowse',
         'mdpaTitle' => 'getMdpaTitle',
-        'mdpaDescription' => 'getMdpaDescription'
+        'mdpaDescription' => 'getMdpaDescription',
+        'activityCard' => 'getActivityCard',
+        'brandWall' => 'getBrandWall'
     ];
 
     /**
@@ -417,6 +432,7 @@ class ComponentValue implements ModelInterface, ArrayAccess
         $this->container['miniCardLink'] = isset($data['miniCardLink']) ? $data['miniCardLink'] : null;
         $this->container['floatingZoneList'] = isset($data['floatingZoneList']) ? $data['floatingZoneList'] : null;
         $this->container['videoChannelsContent'] = isset($data['videoChannelsContent']) ? $data['videoChannelsContent'] : null;
+        $this->container['audio'] = isset($data['audio']) ? $data['audio'] : null;
         $this->container['wechatShopActivity'] = isset($data['wechatShopActivity']) ? $data['wechatShopActivity'] : null;
         $this->container['wxgameDirectPage'] = isset($data['wxgameDirectPage']) ? $data['wxgameDirectPage'] : null;
         $this->container['videoList'] = isset($data['videoList']) ? $data['videoList'] : null;
@@ -425,6 +441,8 @@ class ComponentValue implements ModelInterface, ArrayAccess
         $this->container['rewardedBrowse'] = isset($data['rewardedBrowse']) ? $data['rewardedBrowse'] : null;
         $this->container['mdpaTitle'] = isset($data['mdpaTitle']) ? $data['mdpaTitle'] : null;
         $this->container['mdpaDescription'] = isset($data['mdpaDescription']) ? $data['mdpaDescription'] : null;
+        $this->container['activityCard'] = isset($data['activityCard']) ? $data['activityCard'] : null;
+        $this->container['brandWall'] = isset($data['brandWall']) ? $data['brandWall'] : null;
     }
 
     /**
@@ -1268,6 +1286,30 @@ class ComponentValue implements ModelInterface, ArrayAccess
     }
 
     /**
+     * Gets audio
+     *
+     * @return \TencentAds\Model\V3\AudioComponent|mixed
+     */
+    public function getAudio()
+    {
+        return $this->container['audio'];
+    }
+
+    /**
+     * Sets audio
+     *
+     * @param \TencentAds\Model\V3\AudioComponent|mixed $audio audio
+     *
+     * @return $this
+     */
+    public function setAudio($audio)
+    {
+        $this->container['audio'] = $audio;
+
+        return $this;
+    }
+
+    /**
      * Gets wechatShopActivity
      *
      * @return \TencentAds\Model\V3\WechatShopActivityComponent|mixed
@@ -1455,6 +1497,54 @@ class ComponentValue implements ModelInterface, ArrayAccess
     public function setMdpaDescription($mdpaDescription)
     {
         $this->container['mdpaDescription'] = $mdpaDescription;
+
+        return $this;
+    }
+
+    /**
+     * Gets activityCard
+     *
+     * @return \TencentAds\Model\V3\ActivityCardComponent|mixed
+     */
+    public function getActivityCard()
+    {
+        return $this->container['activityCard'];
+    }
+
+    /**
+     * Sets activityCard
+     *
+     * @param \TencentAds\Model\V3\ActivityCardComponent|mixed $activityCard activityCard
+     *
+     * @return $this
+     */
+    public function setActivityCard($activityCard)
+    {
+        $this->container['activityCard'] = $activityCard;
+
+        return $this;
+    }
+
+    /**
+     * Gets brandWall
+     *
+     * @return \TencentAds\Model\V3\BrandWallComponent|mixed
+     */
+    public function getBrandWall()
+    {
+        return $this->container['brandWall'];
+    }
+
+    /**
+     * Sets brandWall
+     *
+     * @param \TencentAds\Model\V3\BrandWallComponent|mixed $brandWall brandWall
+     *
+     * @return $this
+     */
+    public function setBrandWall($brandWall)
+    {
+        $this->container['brandWall'] = $brandWall;
 
         return $this;
     }

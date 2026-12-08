@@ -84,6 +84,7 @@ class CalcStatus
     const SETTLED_ACCOUNT = 'STATUS_SETTLED_ACCOUNT';
     const PRE_LOCK = 'STATUS_PRE_LOCK';
     const CANCEL = 'STATUS_CANCEL';
+    const PART_APPROVED = 'STATUS_PART_APPROVED';
     
     /**
      * Gets allowable values of the enum
@@ -132,6 +133,7 @@ class CalcStatus
             self::SETTLED_ACCOUNT,
             self::PRE_LOCK,
             self::CANCEL,
+            self::PART_APPROVED,
         ];
     }
 }

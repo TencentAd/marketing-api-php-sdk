@@ -63,7 +63,8 @@ class WechatChannelsAuthorizationUpdateRequest implements ModelInterface, ArrayA
         'authorizationTtl' => 'int',
         'authorizationRelationship' => '\TencentAds\Model\V3\WechatChannelsCertificationRelationship',
         'authorizationScope' => '\TencentAds\Model\V3\WechatChannelsAuthScope',
-        'authorizationCertificationList' => '\TencentAds\Model\V3\Certification[]'
+        'authorizationCertificationList' => '\TencentAds\Model\V3\Certification[]',
+        'authorizationSubScope' => '\TencentAds\Model\V3\WechatChannelsAuthSubScope'
     ];
 
     /**
@@ -78,7 +79,8 @@ class WechatChannelsAuthorizationUpdateRequest implements ModelInterface, ArrayA
         'authorizationTtl' => 'int64',
         'authorizationRelationship' => null,
         'authorizationScope' => null,
-        'authorizationCertificationList' => null
+        'authorizationCertificationList' => null,
+        'authorizationSubScope' => null
     ];
 
     /**
@@ -114,7 +116,8 @@ class WechatChannelsAuthorizationUpdateRequest implements ModelInterface, ArrayA
         'authorizationTtl' => 'authorization_ttl',
         'authorizationRelationship' => 'authorization_relationship',
         'authorizationScope' => 'authorization_scope',
-        'authorizationCertificationList' => 'authorization_certification_list'
+        'authorizationCertificationList' => 'authorization_certification_list',
+        'authorizationSubScope' => 'authorization_sub_scope'
     ];
 
     /**
@@ -129,7 +132,8 @@ class WechatChannelsAuthorizationUpdateRequest implements ModelInterface, ArrayA
         'authorizationTtl' => 'setAuthorizationTtl',
         'authorizationRelationship' => 'setAuthorizationRelationship',
         'authorizationScope' => 'setAuthorizationScope',
-        'authorizationCertificationList' => 'setAuthorizationCertificationList'
+        'authorizationCertificationList' => 'setAuthorizationCertificationList',
+        'authorizationSubScope' => 'setAuthorizationSubScope'
     ];
 
     /**
@@ -144,7 +148,8 @@ class WechatChannelsAuthorizationUpdateRequest implements ModelInterface, ArrayA
         'authorizationTtl' => 'getAuthorizationTtl',
         'authorizationRelationship' => 'getAuthorizationRelationship',
         'authorizationScope' => 'getAuthorizationScope',
-        'authorizationCertificationList' => 'getAuthorizationCertificationList'
+        'authorizationCertificationList' => 'getAuthorizationCertificationList',
+        'authorizationSubScope' => 'getAuthorizationSubScope'
     ];
 
     /**
@@ -214,6 +219,7 @@ class WechatChannelsAuthorizationUpdateRequest implements ModelInterface, ArrayA
         $this->container['authorizationRelationship'] = isset($data['authorizationRelationship']) ? $data['authorizationRelationship'] : null;
         $this->container['authorizationScope'] = isset($data['authorizationScope']) ? $data['authorizationScope'] : null;
         $this->container['authorizationCertificationList'] = isset($data['authorizationCertificationList']) ? $data['authorizationCertificationList'] : null;
+        $this->container['authorizationSubScope'] = isset($data['authorizationSubScope']) ? $data['authorizationSubScope'] : null;
     }
 
     /**
@@ -404,6 +410,30 @@ class WechatChannelsAuthorizationUpdateRequest implements ModelInterface, ArrayA
     public function setAuthorizationCertificationList($authorizationCertificationList)
     {
         $this->container['authorizationCertificationList'] = $authorizationCertificationList;
+
+        return $this;
+    }
+
+    /**
+     * Gets authorizationSubScope
+     *
+     * @return \TencentAds\Model\V3\WechatChannelsAuthSubScope|mixed
+     */
+    public function getAuthorizationSubScope()
+    {
+        return $this->container['authorizationSubScope'];
+    }
+
+    /**
+     * Sets authorizationSubScope
+     *
+     * @param \TencentAds\Model\V3\WechatChannelsAuthSubScope|mixed $authorizationSubScope authorizationSubScope
+     *
+     * @return $this
+     */
+    public function setAuthorizationSubScope($authorizationSubScope)
+    {
+        $this->container['authorizationSubScope'] = $authorizationSubScope;
 
         return $this;
     }

@@ -63,7 +63,8 @@ class WechatChannelsAuthorizationAddRequest implements ModelInterface, ArrayAcce
         'authorizationRelationship' => '\TencentAds\Model\V3\WechatChannelsCertificationRelationship',
         'authorizationScope' => '\TencentAds\Model\V3\WechatChannelsAuthScope',
         'authorizationBeginTime' => 'int',
-        'authorizationTtl' => 'int'
+        'authorizationTtl' => 'int',
+        'authorizationSubScope' => '\TencentAds\Model\V3\WechatChannelsAuthSubScope'
     ];
 
     /**
@@ -78,7 +79,8 @@ class WechatChannelsAuthorizationAddRequest implements ModelInterface, ArrayAcce
         'authorizationRelationship' => null,
         'authorizationScope' => null,
         'authorizationBeginTime' => 'int64',
-        'authorizationTtl' => 'int64'
+        'authorizationTtl' => 'int64',
+        'authorizationSubScope' => null
     ];
 
     /**
@@ -114,7 +116,8 @@ class WechatChannelsAuthorizationAddRequest implements ModelInterface, ArrayAcce
         'authorizationRelationship' => 'authorization_relationship',
         'authorizationScope' => 'authorization_scope',
         'authorizationBeginTime' => 'authorization_begin_time',
-        'authorizationTtl' => 'authorization_ttl'
+        'authorizationTtl' => 'authorization_ttl',
+        'authorizationSubScope' => 'authorization_sub_scope'
     ];
 
     /**
@@ -129,7 +132,8 @@ class WechatChannelsAuthorizationAddRequest implements ModelInterface, ArrayAcce
         'authorizationRelationship' => 'setAuthorizationRelationship',
         'authorizationScope' => 'setAuthorizationScope',
         'authorizationBeginTime' => 'setAuthorizationBeginTime',
-        'authorizationTtl' => 'setAuthorizationTtl'
+        'authorizationTtl' => 'setAuthorizationTtl',
+        'authorizationSubScope' => 'setAuthorizationSubScope'
     ];
 
     /**
@@ -144,7 +148,8 @@ class WechatChannelsAuthorizationAddRequest implements ModelInterface, ArrayAcce
         'authorizationRelationship' => 'getAuthorizationRelationship',
         'authorizationScope' => 'getAuthorizationScope',
         'authorizationBeginTime' => 'getAuthorizationBeginTime',
-        'authorizationTtl' => 'getAuthorizationTtl'
+        'authorizationTtl' => 'getAuthorizationTtl',
+        'authorizationSubScope' => 'getAuthorizationSubScope'
     ];
 
     /**
@@ -214,6 +219,7 @@ class WechatChannelsAuthorizationAddRequest implements ModelInterface, ArrayAcce
         $this->container['authorizationScope'] = isset($data['authorizationScope']) ? $data['authorizationScope'] : null;
         $this->container['authorizationBeginTime'] = isset($data['authorizationBeginTime']) ? $data['authorizationBeginTime'] : null;
         $this->container['authorizationTtl'] = isset($data['authorizationTtl']) ? $data['authorizationTtl'] : null;
+        $this->container['authorizationSubScope'] = isset($data['authorizationSubScope']) ? $data['authorizationSubScope'] : null;
     }
 
     /**
@@ -404,6 +410,30 @@ class WechatChannelsAuthorizationAddRequest implements ModelInterface, ArrayAcce
     public function setAuthorizationTtl($authorizationTtl)
     {
         $this->container['authorizationTtl'] = $authorizationTtl;
+
+        return $this;
+    }
+
+    /**
+     * Gets authorizationSubScope
+     *
+     * @return \TencentAds\Model\V3\WechatChannelsAuthSubScope|mixed
+     */
+    public function getAuthorizationSubScope()
+    {
+        return $this->container['authorizationSubScope'];
+    }
+
+    /**
+     * Sets authorizationSubScope
+     *
+     * @param \TencentAds\Model\V3\WechatChannelsAuthSubScope|mixed $authorizationSubScope authorizationSubScope
+     *
+     * @return $this
+     */
+    public function setAuthorizationSubScope($authorizationSubScope)
+    {
+        $this->container['authorizationSubScope'] = $authorizationSubScope;
 
         return $this;
     }

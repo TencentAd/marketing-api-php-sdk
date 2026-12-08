@@ -122,11 +122,18 @@ class ComponentType
     const V2_MDPA_TITLE = 'V2_MDPA_TITLE';
     const V2_MDPA_DESCRIPTION = 'V2_MDPA_DESCRIPTION';
     const V2_FLOATING_ZONE_IMAGE_TEXT = 'V2_FLOATING_ZONE_IMAGE_TEXT';
+    const V2_IMAGE_9_X16 = 'V2_IMAGE_9X16';
     const V2_DOCTOR_CARD = 'V2_DOCTOR_CARD';
     const V2_IMAGE_LIST_16_X9 = 'V2_IMAGE_LIST_16X9';
     const V2_CHANNELS_BRAND = 'V2_CHANNELS_BRAND';
     const V2_IMAGE_JUMP_1_X1 = 'V2_IMAGE_JUMP_1X1';
     const V2_IMAGE_JUMP_16_X9 = 'V2_IMAGE_JUMP_16X9';
+    const V2_WECHAT_CHANNELS_CONTENT = 'V2_WECHAT_CHANNELS_CONTENT';
+    const V2_ACTIVITY_CARD = 'V2_ACTIVITY_CARD';
+    const V2_BRAND_WALL = 'V2_BRAND_WALL';
+    const V2_AUDIO = 'V2_AUDIO';
+    const V2_SOCIAL_SKILL = 'V2_SOCIAL_SKILL';
+    const V2_WECHAT_SHOP_ACTIVITY = 'V2_WECHAT_SHOP_ACTIVITY';
     const SEARCH_ALGORITHM_GEN = 'SEARCH_ALGORITHM_GEN';
     const SEARCH_DERIVATIVE_TITLE = 'SEARCH_DERIVATIVE_TITLE';
     const SMART_DELIVERY_AIGC = 'SMART_DELIVERY_AIGC';
@@ -217,11 +224,18 @@ class ComponentType
             self::V2_MDPA_TITLE,
             self::V2_MDPA_DESCRIPTION,
             self::V2_FLOATING_ZONE_IMAGE_TEXT,
+            self::V2_IMAGE_9_X16,
             self::V2_DOCTOR_CARD,
             self::V2_IMAGE_LIST_16_X9,
             self::V2_CHANNELS_BRAND,
             self::V2_IMAGE_JUMP_1_X1,
             self::V2_IMAGE_JUMP_16_X9,
+            self::V2_WECHAT_CHANNELS_CONTENT,
+            self::V2_ACTIVITY_CARD,
+            self::V2_BRAND_WALL,
+            self::V2_AUDIO,
+            self::V2_SOCIAL_SKILL,
+            self::V2_WECHAT_SHOP_ACTIVITY,
             self::SEARCH_ALGORITHM_GEN,
             self::SEARCH_DERIVATIVE_TITLE,
             self::SMART_DELIVERY_AIGC,

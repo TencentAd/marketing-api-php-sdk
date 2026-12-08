@@ -98,7 +98,8 @@ class AdgroupsUpdateRequest implements ModelInterface, ArrayAccess
         'customCostRoiCap' => 'double',
         'industryValueExplore' => '\TencentAds\Model\V3\IndustryValueExplore',
         'smartTargetingMode' => '\TencentAds\Model\V3\SmartTargetingMode',
-        'smartCouponMode' => '\TencentAds\Model\V3\SmartCouponMode'
+        'smartCouponMode' => '\TencentAds\Model\V3\SmartCouponMode',
+        'nineImagesExpansion' => '\TencentAds\Model\V3\NineImagesExpansion'
     ];
 
     /**
@@ -148,7 +149,8 @@ class AdgroupsUpdateRequest implements ModelInterface, ArrayAccess
         'customCostRoiCap' => 'double',
         'industryValueExplore' => null,
         'smartTargetingMode' => null,
-        'smartCouponMode' => null
+        'smartCouponMode' => null,
+        'nineImagesExpansion' => null
     ];
 
     /**
@@ -219,7 +221,8 @@ class AdgroupsUpdateRequest implements ModelInterface, ArrayAccess
         'customCostRoiCap' => 'custom_cost_roi_cap',
         'industryValueExplore' => 'industry_value_explore',
         'smartTargetingMode' => 'smart_targeting_mode',
-        'smartCouponMode' => 'smart_coupon_mode'
+        'smartCouponMode' => 'smart_coupon_mode',
+        'nineImagesExpansion' => 'nine_images_expansion'
     ];
 
     /**
@@ -269,7 +272,8 @@ class AdgroupsUpdateRequest implements ModelInterface, ArrayAccess
         'customCostRoiCap' => 'setCustomCostRoiCap',
         'industryValueExplore' => 'setIndustryValueExplore',
         'smartTargetingMode' => 'setSmartTargetingMode',
-        'smartCouponMode' => 'setSmartCouponMode'
+        'smartCouponMode' => 'setSmartCouponMode',
+        'nineImagesExpansion' => 'setNineImagesExpansion'
     ];
 
     /**
@@ -319,7 +323,8 @@ class AdgroupsUpdateRequest implements ModelInterface, ArrayAccess
         'customCostRoiCap' => 'getCustomCostRoiCap',
         'industryValueExplore' => 'getIndustryValueExplore',
         'smartTargetingMode' => 'getSmartTargetingMode',
-        'smartCouponMode' => 'getSmartCouponMode'
+        'smartCouponMode' => 'getSmartCouponMode',
+        'nineImagesExpansion' => 'getNineImagesExpansion'
     ];
 
     /**
@@ -424,6 +429,7 @@ class AdgroupsUpdateRequest implements ModelInterface, ArrayAccess
         $this->container['industryValueExplore'] = isset($data['industryValueExplore']) ? $data['industryValueExplore'] : null;
         $this->container['smartTargetingMode'] = isset($data['smartTargetingMode']) ? $data['smartTargetingMode'] : null;
         $this->container['smartCouponMode'] = isset($data['smartCouponMode']) ? $data['smartCouponMode'] : null;
+        $this->container['nineImagesExpansion'] = isset($data['nineImagesExpansion']) ? $data['nineImagesExpansion'] : null;
     }
 
     /**
@@ -1454,6 +1460,30 @@ class AdgroupsUpdateRequest implements ModelInterface, ArrayAccess
     public function setSmartCouponMode($smartCouponMode)
     {
         $this->container['smartCouponMode'] = $smartCouponMode;
+
+        return $this;
+    }
+
+    /**
+     * Gets nineImagesExpansion
+     *
+     * @return \TencentAds\Model\V3\NineImagesExpansion|mixed
+     */
+    public function getNineImagesExpansion()
+    {
+        return $this->container['nineImagesExpansion'];
+    }
+
+    /**
+     * Sets nineImagesExpansion
+     *
+     * @param \TencentAds\Model\V3\NineImagesExpansion|mixed $nineImagesExpansion nineImagesExpansion
+     *
+     * @return $this
+     */
+    public function setNineImagesExpansion($nineImagesExpansion)
+    {
+        $this->container['nineImagesExpansion'] = $nineImagesExpansion;
 
         return $this;
     }

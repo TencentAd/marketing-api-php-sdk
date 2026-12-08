@@ -74,7 +74,8 @@ class WechatChannelsAccountStruct implements ModelInterface, ArrayAccess
         'authorizationTtl' => 'int',
         'isDisable' => 'bool',
         'disableMessage' => 'string',
-        'authorizationStatus' => '\TencentAds\Model\V3\WechatChannelsAuthStatus'
+        'authorizationStatus' => '\TencentAds\Model\V3\WechatChannelsAuthStatus',
+        'authorizationSubScope' => '\TencentAds\Model\V3\WechatChannelsAuthSubScope'
     ];
 
     /**
@@ -99,7 +100,8 @@ class WechatChannelsAccountStruct implements ModelInterface, ArrayAccess
         'authorizationTtl' => 'int64',
         'isDisable' => null,
         'disableMessage' => null,
-        'authorizationStatus' => null
+        'authorizationStatus' => null,
+        'authorizationSubScope' => null
     ];
 
     /**
@@ -145,7 +147,8 @@ class WechatChannelsAccountStruct implements ModelInterface, ArrayAccess
         'authorizationTtl' => 'authorization_ttl',
         'isDisable' => 'is_disable',
         'disableMessage' => 'disable_message',
-        'authorizationStatus' => 'authorization_status'
+        'authorizationStatus' => 'authorization_status',
+        'authorizationSubScope' => 'authorization_sub_scope'
     ];
 
     /**
@@ -170,7 +173,8 @@ class WechatChannelsAccountStruct implements ModelInterface, ArrayAccess
         'authorizationTtl' => 'setAuthorizationTtl',
         'isDisable' => 'setIsDisable',
         'disableMessage' => 'setDisableMessage',
-        'authorizationStatus' => 'setAuthorizationStatus'
+        'authorizationStatus' => 'setAuthorizationStatus',
+        'authorizationSubScope' => 'setAuthorizationSubScope'
     ];
 
     /**
@@ -195,7 +199,8 @@ class WechatChannelsAccountStruct implements ModelInterface, ArrayAccess
         'authorizationTtl' => 'getAuthorizationTtl',
         'isDisable' => 'getIsDisable',
         'disableMessage' => 'getDisableMessage',
-        'authorizationStatus' => 'getAuthorizationStatus'
+        'authorizationStatus' => 'getAuthorizationStatus',
+        'authorizationSubScope' => 'getAuthorizationSubScope'
     ];
 
     /**
@@ -275,6 +280,7 @@ class WechatChannelsAccountStruct implements ModelInterface, ArrayAccess
         $this->container['isDisable'] = isset($data['isDisable']) ? $data['isDisable'] : null;
         $this->container['disableMessage'] = isset($data['disableMessage']) ? $data['disableMessage'] : null;
         $this->container['authorizationStatus'] = isset($data['authorizationStatus']) ? $data['authorizationStatus'] : null;
+        $this->container['authorizationSubScope'] = isset($data['authorizationSubScope']) ? $data['authorizationSubScope'] : null;
     }
 
     /**
@@ -705,6 +711,30 @@ class WechatChannelsAccountStruct implements ModelInterface, ArrayAccess
     public function setAuthorizationStatus($authorizationStatus)
     {
         $this->container['authorizationStatus'] = $authorizationStatus;
+
+        return $this;
+    }
+
+    /**
+     * Gets authorizationSubScope
+     *
+     * @return \TencentAds\Model\V3\WechatChannelsAuthSubScope|mixed
+     */
+    public function getAuthorizationSubScope()
+    {
+        return $this->container['authorizationSubScope'];
+    }
+
+    /**
+     * Sets authorizationSubScope
+     *
+     * @param \TencentAds\Model\V3\WechatChannelsAuthSubScope|mixed $authorizationSubScope authorizationSubScope
+     *
+     * @return $this
+     */
+    public function setAuthorizationSubScope($authorizationSubScope)
+    {
+        $this->container['authorizationSubScope'] = $authorizationSubScope;
 
         return $this;
     }
